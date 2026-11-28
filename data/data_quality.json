@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-28T03:52:43Z",
+  "checked_at": "2026-11-28T23:11:15Z",
   "evidence_grade": "【已验证】本地文件解析事实",
-  "report_date": "2026-11-28",
-  "report_path": "/home/runner/work/ah-predictions/ah-predictions/reports/2026/11/2026-11-28.json",
+  "report_date": "2026-11-29",
+  "report_path": "/home/runner/work/ah-predictions/ah-predictions/reports/2026/11/2026-11-29.json",
   "report_exists": true,
   "report_parsed": true,
   "note": "只读盘点：不写回 predictions.csv / 报告 / 台账，不改任何模型或核验口径；所有数字来自文件解析，缺字段写『未取得』，不推断原因、不补造任何赛程盘口水位比分；样本精度只说明区间宽度，不构成命中率或优势结论（是否达门槛由 review.py 判定）。",
@@ -17,10 +17,10 @@
     {
       "code": "CANDIDATE_TRUNCATION",
       "severity": "info",
-      "message": "窗口内 86 场未进候选池（配置事实，不推断漏采）",
+      "message": "窗口内 9 场未进候选池（配置事实，不推断漏采）",
       "evidence": {
         "max": 32,
-        "total": 118
+        "total": 41
       }
     },
     {
@@ -37,29 +37,29 @@
       "severity": "info",
       "message": "报告已写明盘口核验各项场数，事实已抄录；不解释成因、不推断覆盖",
       "evidence": {
-        "no_quotes": 14,
-        "no_shared_book": 14,
-        "sources:1<2": 4,
-        "stale>1800s": 4,
-        "verified:0<1": 18
+        "no_quotes": 2,
+        "no_shared_book": 22,
+        "sources:1<2": 8,
+        "stale>7200s": 9,
+        "verified:0<1": 30
       }
     }
   ],
   "candidate_coverage": {
-    "raw": "筛查上限 32 场；窗口内共发现 118 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 32场；oddspapi:no_fixture_match 32场；盘口核验：no_quotes 14场；no_shared_book 14场；sources:1<2 4场；stale>1800s 4场；verified:0<1 18场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+    "raw": "筛查上限 32 场；窗口内共发现 41 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 32场；oddspapi:no_fixture_match 32场；盘口核验：no_quotes 2场；no_shared_book 22场；sources:1<2 8场；stale>7200s 9场；verified:0<1 30场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
     "max_fixtures": 32,
-    "window_total": 118,
-    "not_covered_count": 86,
+    "window_total": 41,
+    "not_covered_count": 9,
     "note": "只解析报告已写明的数字，不推断漏采原因"
   },
   "verification_facts": {
-    "raw": "no_quotes 14场；no_shared_book 14场；sources:1<2 4场；stale>1800s 4场；verified:0<1 18场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded",
+    "raw": "no_quotes 2场；no_shared_book 22场；sources:1<2 8场；stale>7200s 9场；verified:0<1 30场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded",
     "items": {
-      "no_quotes": 14,
-      "no_shared_book": 14,
-      "sources:1<2": 4,
-      "stale>1800s": 4,
-      "verified:0<1": 18
+      "no_quotes": 2,
+      "no_shared_book": 22,
+      "sources:1<2": 8,
+      "stale>7200s": 9,
+      "verified:0<1": 30
     },
     "note": "只抄录报告已写明的项目与场数，不解释成因、不推断数据充足"
   },
@@ -89,8 +89,8 @@
       "odds_if_known": 24
     },
     "snapshots_dir": "/home/runner/work/ah-predictions/ah-predictions/data/snapshots/odds",
-    "snapshot_files": 24,
-    "snapshot_match_ids": 441,
+    "snapshot_files": 25,
+    "snapshot_match_ids": 473,
     "joinable_rows": 22,
     "odds_estimated_true": 0,
     "note": "joinable 仅指 match_id 同时出现在预测行与任一快照 csv；不代表已回填 CLV"
@@ -116,7 +116,7 @@
     "collection_notes": [
       "API-Football 未启用",
       "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 32场；oddspapi:no_fixture_match 32场",
-      "盘口核验：no_quotes 14场；no_shared_book 14场；sources:1<2 4场；stale>1800s 4场；verified:0<1 18场"
+      "盘口核验：no_quotes 2场；no_shared_book 22场；sources:1<2 8场；stale>7200s 9场；verified:0<1 30场"
     ],
     "collection_errors": [
       "OddsPapi 赛程 acl_elite: BudgetExceeded",
