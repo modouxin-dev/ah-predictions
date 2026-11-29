@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-28T23:11:15Z",
+  "generated_at": "2026-11-29T02:59:13Z",
   "edition": "automatic",
   "odds_format": "HK",
   "picks": [],
@@ -19,6 +19,26 @@
       "confidence": null,
       "withheld_category": "盘口跨来源核验未通过",
       "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "titan007-3000211",
+      "fixture_id": null,
+      "league_id": "j2",
+      "league": "日职乙",
+      "home": "八户云罗里",
+      "away": "藤枝MYFC",
+      "kickoff_utc": "2026-11-29T04:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": -0.25,
+        "home_water": 0.78,
+        "away_water": 1.12
+      }
     },
     {
       "match_id": "infs-evt_2MVT2MAY",
@@ -63,6 +83,46 @@
       "withheld_reason": "盘口跨来源核验未通过"
     },
     {
+      "match_id": "titan007-3000558",
+      "fixture_id": null,
+      "league_id": "j1",
+      "league": "日职联",
+      "home": "水户蜀葵",
+      "away": "长崎成功丸",
+      "kickoff_utc": "2026-11-29T05:00:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": -0.0,
+        "home_water": 0.91,
+        "away_water": 0.98
+      }
+    },
+    {
+      "match_id": "titan007-3000562",
+      "fixture_id": null,
+      "league_id": "j1",
+      "league": "日职联",
+      "home": "横滨水手",
+      "away": "FC东京",
+      "kickoff_utc": "2026-11-29T05:00:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": 0.75,
+        "home_water": 1.04,
+        "away_water": 0.85
+      }
+    },
+    {
       "match_id": "infs-evt_9DYTVVH2",
       "fixture_id": null,
       "league_id": "j2",
@@ -105,48 +165,6 @@
       "withheld_reason": "盘口跨来源核验未通过"
     },
     {
-      "match_id": "infs-evt_PYM1Z2WS",
-      "fixture_id": null,
-      "league_id": "j2",
-      "league": "日职乙",
-      "home": "S.Bellmare",
-      "away": "Kataller Toyama",
-      "kickoff_utc": "2026-11-29T05:00:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "infs-evt_QNDJM7CS",
-      "fixture_id": null,
-      "league_id": "j2",
-      "league": "日职乙",
-      "home": "A.Niigata",
-      "away": "Ventforet Kofu",
-      "kickoff_utc": "2026-11-29T05:00:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "infs-evt_T9PYR068",
-      "fixture_id": null,
-      "league_id": "j2",
-      "league": "日职乙",
-      "home": "Oita Trinita",
-      "away": "Tokushima Vortis",
-      "kickoff_utc": "2026-11-29T05:00:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
       "match_id": "fd-558517",
       "fixture_id": null,
       "league_id": "seriea",
@@ -159,6 +177,26 @@
       "confidence": null,
       "withheld_category": "盘口跨来源核验未通过",
       "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "titan007-2993883",
+      "fixture_id": null,
+      "league_id": "seriea",
+      "league": "意甲",
+      "home": "乌迪内斯",
+      "away": "佛罗伦萨",
+      "kickoff_utc": "2026-11-29T11:30:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": 0.25,
+        "home_water": 0.91,
+        "away_water": 0.97
+      }
     },
     {
       "match_id": "fd-560656",
@@ -175,6 +213,26 @@
       "withheld_reason": "盘口跨来源核验未通过"
     },
     {
+      "match_id": "titan007-3003962",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "埃弗顿",
+      "away": "利物浦",
+      "kickoff_utc": "2026-11-29T12:00:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": 0.75,
+        "home_water": 0.93,
+        "away_water": 0.95
+      }
+    },
+    {
       "match_id": "fd-561976",
       "fixture_id": null,
       "league_id": "championship",
@@ -189,6 +247,26 @@
       "withheld_reason": "盘口跨来源核验未通过"
     },
     {
+      "match_id": "titan007-3008366",
+      "fixture_id": null,
+      "league_id": "championship",
+      "league": "英冠",
+      "home": "斯旺西",
+      "away": "卡迪夫城",
+      "kickoff_utc": "2026-11-29T12:00:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": -0.25,
+        "home_water": 0.88,
+        "away_water": 1.0
+      }
+    },
+    {
       "match_id": "fd-564761",
       "fixture_id": null,
       "league_id": "laliga",
@@ -201,6 +279,26 @@
       "confidence": null,
       "withheld_category": "盘口跨来源核验未通过",
       "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "titan007-3013781",
+      "fixture_id": null,
+      "league_id": "laliga",
+      "league": "西甲",
+      "home": "巴伦西亚",
+      "away": "奥萨苏纳",
+      "kickoff_utc": "2026-11-29T13:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": -0.25,
+        "home_water": 0.84,
+        "away_water": 1.04
+      }
     },
     {
       "match_id": "fd-558509",
@@ -229,6 +327,46 @@
       "confidence": null,
       "withheld_category": "盘口跨来源核验未通过",
       "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "titan007-2993881",
+      "fixture_id": null,
+      "league_id": "seriea",
+      "league": "意甲",
+      "home": "萨索洛",
+      "away": "那不勒斯",
+      "kickoff_utc": "2026-11-29T14:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": 0.75,
+        "home_water": 1.0,
+        "away_water": 0.88
+      }
+    },
+    {
+      "match_id": "titan007-2995408",
+      "fixture_id": null,
+      "league_id": "ligue1",
+      "league": "法甲",
+      "home": "欧塞尔",
+      "away": "马赛",
+      "kickoff_utc": "2026-11-29T14:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": 0.5,
+        "home_water": 0.87,
+        "away_water": 1.01
+      }
     },
     {
       "match_id": "fd-560657",
@@ -287,6 +425,86 @@
       "withheld_reason": "盘口跨来源核验未通过"
     },
     {
+      "match_id": "titan007-3003960",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "布莱顿",
+      "away": "纽卡斯尔联",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": -1.0,
+        "home_water": 0.94,
+        "away_water": 0.94
+      }
+    },
+    {
+      "match_id": "titan007-3003961",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "水晶宫",
+      "away": "赫尔城",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": -0.5,
+        "home_water": 0.93,
+        "away_water": 0.95
+      }
+    },
+    {
+      "match_id": "titan007-3003963",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "富勒姆",
+      "away": "伯恩茅斯",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": 0.25,
+        "home_water": 0.81,
+        "away_water": 1.07
+      }
+    },
+    {
+      "match_id": "titan007-3003968",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "桑德兰",
+      "away": "托特纳姆热刺",
+      "kickoff_utc": "2026-11-29T14:05:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": 0.5,
+        "home_water": 0.96,
+        "away_water": 0.92
+      }
+    },
+    {
       "match_id": "fd-565873",
       "fixture_id": null,
       "league_id": "bundesliga",
@@ -301,177 +519,43 @@
       "withheld_reason": "盘口跨来源核验未通过"
     },
     {
-      "match_id": "fd-564766",
-      "fixture_id": null,
-      "league_id": "laliga",
-      "league": "西甲",
-      "home": "RC Deportivo La Coruña",
-      "away": "FC Barcelona",
-      "kickoff_utc": "2026-11-29T15:15:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "fd-559618",
-      "fixture_id": null,
-      "league_id": "ligue1",
-      "league": "法甲",
-      "home": "Toulouse FC",
-      "away": "Stade Rennais FC 1901",
-      "kickoff_utc": "2026-11-29T16:15:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "infs-evt_PYM2XMWS",
-      "fixture_id": null,
-      "league_id": "ligue1",
-      "league": "法甲",
-      "home": "Toulouse",
-      "away": "Stade Rennes",
-      "kickoff_utc": "2026-11-29T16:15:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "fd-560654",
-      "fixture_id": null,
-      "league_id": "epl",
-      "league": "英超",
-      "home": "Arsenal FC",
-      "away": "Manchester City FC",
-      "kickoff_utc": "2026-11-29T16:30:00Z",
-      "tier": 1,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "fd-565871",
+      "match_id": "titan007-3018878",
       "fixture_id": null,
       "league_id": "bundesliga",
       "league": "德甲",
-      "home": "TSG 1899 Hoffenheim",
-      "away": "FC Augsburg",
-      "kickoff_utc": "2026-11-29T16:30:00Z",
+      "home": "弗赖堡",
+      "away": "RB莱比锡",
+      "kickoff_utc": "2026-11-29T14:30:00Z",
       "tier": 2,
       "list": "watchlist",
       "confidence": null,
       "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "fd-558512",
-      "fixture_id": null,
-      "league_id": "seriea",
-      "league": "意甲",
-      "home": "AS Roma",
-      "away": "AC Monza",
-      "kickoff_utc": "2026-11-29T17:00:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "fd-564758",
-      "fixture_id": null,
-      "league_id": "laliga",
-      "league": "西甲",
-      "home": "RC Celta de Vigo",
-      "away": "Villarreal CF",
-      "kickoff_utc": "2026-11-29T17:30:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "fd-565872",
-      "fixture_id": null,
-      "league_id": "bundesliga",
-      "league": "德甲",
-      "home": "Borussia Dortmund",
-      "away": "Bayer 04 Leverkusen",
-      "kickoff_utc": "2026-11-29T18:30:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "fd-558511",
-      "fixture_id": null,
-      "league_id": "seriea",
-      "league": "意甲",
-      "home": "Como 1907",
-      "away": "Juventus FC",
-      "kickoff_utc": "2026-11-29T19:45:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "fd-559615",
-      "fixture_id": null,
-      "league_id": "ligue1",
-      "league": "法甲",
-      "home": "Olympique Lyonnais",
-      "away": "AS Monaco FC",
-      "kickoff_utc": "2026-11-29T19:45:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "infs-evt_T9P14W68",
-      "fixture_id": null,
-      "league_id": "ligue1",
-      "league": "法甲",
-      "home": "Lyon",
-      "away": "Monaco",
-      "kickoff_utc": "2026-11-29T19:45:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": 0.25,
+        "home_water": 0.79,
+        "away_water": 1.09
+      }
     }
   ],
   "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
-  "not_covered": "筛查上限 32 场；窗口内共发现 41 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 32场；oddspapi:no_fixture_match 32场；盘口核验：no_quotes 2场；no_shared_book 22场；sources:1<2 8场；stale>7200s 9场；verified:0<1 30场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
-  "window_fixtures": 41,
+  "not_covered": "筛查上限 32 场；窗口内共发现 73 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 32场；oddspapi:no_fixture_match 32场；盘口核验：no_quotes 14场；no_shared_book 13场；sources:1<2 5场；stale>7200s 6场；verified:0<1 18场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 73,
   "screening_cap": 32,
-  "outside_screen": 9,
+  "outside_screen": 41,
   "fixture_source_counts": {
     "football_data": {
-      "raw": 51,
+      "raw": 21,
       "added": 21
     },
     "infersports": {
-      "raw": 1327,
+      "raw": 655,
       "added": 20
     },
     "titan007_fixtures": {
-      "raw": 750,
-      "added": 0
+      "raw": 751,
+      "added": 32
     }
   },
   "collection_errors": [
@@ -481,7 +565,7 @@
   "collection_notes": [
     "API-Football 未启用",
     "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 32场；oddspapi:no_fixture_match 32场",
-    "盘口核验：no_quotes 2场；no_shared_book 22场；sources:1<2 8场；stale>7200s 9场；verified:0<1 30场"
+    "盘口核验：no_quotes 14场；no_shared_book 13场；sources:1<2 5场；stale>7200s 6场；verified:0<1 18场"
   ],
   "feature_evidence": {
     "schema": 1,
