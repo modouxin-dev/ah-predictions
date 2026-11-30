@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T03:12:26Z",
+  "edition": "automatic",
+  "odds_format": "HK",
+  "picks": [],
+  "watched": [],
+  "watchlist": [
+    {
+      "match_id": "titan007-3117231",
+      "fixture_id": null,
+      "league_id": "interim_titan_intl_friendly",
+      "league": "国际友谊（titan007 原名）",
+      "home": "塞浦路斯女足",
+      "away": "卢森堡女足",
+      "kickoff_utc": "2026-11-30T09:00:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过",
+      "titan007_observation": {
+        "source": "titan007",
+        "home_line": -0.0,
+        "home_water": 1.08,
+        "away_water": 0.62
+      }
+    },
+    {
+      "match_id": "titan007-3117505",
+      "fixture_id": null,
+      "league_id": "interim_titan_intl_friendly",
+      "league": "国际友谊（titan007 原名）",
+      "home": "瑞典女足U16",
+      "away": "丹麦女足U16",
+      "kickoff_utc": "2026-11-30T13:00:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "titan007-3117232",
+      "fixture_id": null,
+      "league_id": "interim_titan_intl_friendly",
+      "league": "国际友谊（titan007 原名）",
+      "home": "意大利女足U23",
+      "away": "葡萄牙女足U23",
+      "kickoff_utc": "2026-11-30T13:30:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "titan007-3117506",
+      "fixture_id": null,
+      "league_id": "interim_titan_intl_friendly",
+      "league": "国际友谊（titan007 原名）",
+      "home": "瑞士女足U19<font color=#880000>(中)</font>",
+      "away": "瑞典女足U18",
+      "kickoff_utc": "2026-11-30T13:30:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "titan007-3117233",
+      "fixture_id": null,
+      "league_id": "interim_titan_intl_friendly",
+      "league": "国际友谊（titan007 原名）",
+      "home": "巴勒斯坦女足U20<font color=#880000>(中)</font>",
+      "away": "沙特阿拉伯女足U20",
+      "kickoff_utc": "2026-11-30T14:00:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "titan007-3117234",
+      "fixture_id": null,
+      "league_id": "interim_titan_intl_friendly",
+      "league": "国际友谊（titan007 原名）",
+      "home": "突尼斯女足",
+      "away": "俄罗斯女足",
+      "kickoff_utc": "2026-11-30T14:00:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-558516",
+      "fixture_id": null,
+      "league_id": "seriea",
+      "league": "意甲",
+      "home": "US Lecce",
+      "away": "Atalanta BC",
+      "kickoff_utc": "2026-11-30T17:30:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-558510",
+      "fixture_id": null,
+      "league_id": "seriea",
+      "league": "意甲",
+      "home": "Cagliari Calcio",
+      "away": "AC Milan",
+      "kickoff_utc": "2026-11-30T19:45:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-564763",
+      "fixture_id": null,
+      "league_id": "laliga",
+      "league": "西甲",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Getafe CF",
+      "kickoff_utc": "2026-11-30T20:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    }
+  ],
+  "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
+  "not_covered": "筛查上限 32 场；窗口内共发现 9 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 3场；oddspapi:no_fixture_match 3场；盘口核验：no_pinnacle_and_asian<2 1场；no_quotes 5场；no_shared_book 3场；sources:1<2 1场；verified:0<1 4场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 9,
+  "screening_cap": 32,
+  "outside_screen": 0,
+  "fixture_source_counts": {
+    "football_data": {
+      "raw": 3,
+      "added": 3
+    },
+    "infersports": {
+      "raw": 200,
+      "added": 0
+    },
+    "titan007_fixtures": {
+      "raw": 242,
+      "added": 6
+    }
+  },
+  "collection_errors": [
+    "OddsPapi 赛程 acl_elite: BudgetExceeded",
+    "OddsPapi 赛程 csl: BudgetExceeded"
+  ],
+  "collection_notes": [
+    "API-Football 未启用",
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 3场；oddspapi:no_fixture_match 3场",
+    "盘口核验：no_pinnacle_and_asian<2 1场；no_quotes 5场；no_shared_book 3场；sources:1<2 1场；verified:0<1 4场"
+  ],
+  "feature_evidence": {
+    "schema": 1,
+    "mode": "observation",
+    "note": "逐场因子证据；observation 模式不参与 score；无证据不得进评分",
+    "by_match": {}
+  }
+}
