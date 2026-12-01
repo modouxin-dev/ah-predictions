@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T01:44:06Z",
+  "checked_at": "2026-12-01T09:11:03Z",
   "evidence_grade": "【已验证】本地文件解析事实",
-  "close_snapshot_rows_in_repo": 1402,
-  "close_snapshot_unique_matches": 44,
+  "close_snapshot_rows_in_repo": 1499,
+  "close_snapshot_unique_matches": 47,
   "ledger_rows": 24,
   "joined_unique_match_ids": 16,
   "joined_match_ids": [
