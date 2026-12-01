@@ -9,14 +9,17 @@
  "titan007-3117234": {},
  "fd-558516": {
   "infersports": "evt_RVZX8BNK",
-  "odds_api": "f1d2a6064d1452074570bbc656d36a20"
+  "odds_api": "f1d2a6064d1452074570bbc656d36a20",
+  "oddspapi": "id1000002371945434"
  },
  "fd-558510": {
   "infersports": "evt_G53875Y6",
-  "odds_api": "3d57da6bdb20b65145bc2479ee5f2ae7"
+  "odds_api": "3d57da6bdb20b65145bc2479ee5f2ae7",
+  "oddspapi": "id1000002371945426"
  },
  "fd-564763": {
   "infersports": "evt_M1EVSH7T",
-  "odds_api": "b648a7246af1d3a839b0fcd212849a7c"
+  "odds_api": "b648a7246af1d3a839b0fcd212849a7c",
+  "oddspapi": "id1000000872478734"
  }
 }
