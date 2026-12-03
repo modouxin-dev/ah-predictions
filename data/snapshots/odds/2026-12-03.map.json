@@ -140,5 +140,96 @@
  },
  "infs-evt_9DYBSEH2": {
   "infersports": "evt_9DYBSEH2"
+ },
+ "fd-565882": {
+  "oddspapi": "id1000003572513346",
+  "infersports": "evt_G53QXTY6",
+  "odds_api": "4535d59d6670cc8342d5e6b40ce76fb4"
+ },
+ "fd-558502": {
+  "oddspapi": "id1000002371945446",
+  "infersports": "evt_8369Q5M7",
+  "odds_api": "7a3763ed676aa657abff78f841bb851c"
+ },
+ "fd-559609": {
+  "oddspapi": "id1000003472036342",
+  "infersports": "evt_9DY504H2",
+  "odds_api": "2d7a5b011f0c4376e6b5ecf66eb23c38"
+ },
+ "fd-564770": {
+  "oddspapi": "id1000000872478746",
+  "infersports": "evt_CG8JKTP3",
+  "odds_api": "ae879dadcd548f1a496b6751b4d85bff"
+ },
+ "fd-561979": {
+  "oddspapi": "id1000001872340120",
+  "infersports": "evt_9DYF8AH2",
+  "odds_api": "bb7e0cbeb7030e0c954aa0aeb5d1e8ee"
+ },
+ "infs-evt_2MVK6EAY": {
+  "oddspapi": null,
+  "infersports": "evt_2MVK6EAY"
+ },
+ "infs-evt_4RX1JKQV": {
+  "oddspapi": "id1000019672149942",
+  "infersports": "evt_4RX1JKQV",
+  "odds_api": "a5fd47a7ec2e6c8376cc9c79763c7a89"
+ },
+ "infs-evt_5KCBB2TH": {
+  "oddspapi": "id1000041076045184",
+  "infersports": "evt_5KCBB2TH"
+ },
+ "infs-evt_PYM44TWS": {
+  "oddspapi": "id1000041076045186",
+  "infersports": "evt_PYM44TWS",
+  "odds_api": "d10ad91d0d614791669843e53973b6d0"
+ },
+ "infs-evt_T9PSY068": {
+  "oddspapi": "id1000019672149936",
+  "infersports": "evt_T9PSY068",
+  "odds_api": "23fc6dbae30708d768371ade17cb97e7"
+ },
+ "infs-evt_YT1RRKBW": {
+  "oddspapi": "id1000041076045188",
+  "infersports": "evt_YT1RRKBW"
+ },
+ "infs-evt_B60GP9VP": {
+  "oddspapi": "id1000040272151436",
+  "infersports": "evt_B60GP9VP"
+ },
+ "infs-evt_B60GPAVP": {
+  "oddspapi": "id1000040272151434",
+  "infersports": "evt_B60GPAVP"
+ },
+ "infs-evt_G53RQ2Y6": {
+  "oddspapi": "id1000040272151440",
+  "infersports": "evt_G53RQ2Y6"
+ },
+ "infs-evt_NSJW4FGJ": {
+  "oddspapi": "id1000040272151442",
+  "infersports": "evt_NSJW4FGJ"
+ },
+ "infs-evt_VE4YWAS2": {
+  "oddspapi": "id1000040272151432",
+  "infersports": "evt_VE4YWAS2"
+ },
+ "infs-evt_XZ52KVDH": {
+  "oddspapi": "id1000040272151426",
+  "infersports": "evt_XZ52KVDH"
+ },
+ "infs-evt_DJTAK08P": {
+  "oddspapi": "id1000019672149948",
+  "infersports": "evt_DJTAK08P",
+  "odds_api": "85a58bf1ad106922870f469c688e8c96"
+ },
+ "infs-evt_VE4YWKS2": {
+  "oddspapi": "id1000019672149952",
+  "infersports": "evt_VE4YWKS2",
+  "odds_api": "9909cc02529f7ec891c25cffe0c509a0"
+ },
+ "infs-evt_836F2QM7": {
+  "oddspapi": "id1000013672897446",
+  "infersports": "evt_836F2QM7",
+  "odds_api": "ceb0a94664f262f7ced8bac36a0c1dd2"
  }
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T20:22:53Z",
+  "checked_at": "2026-12-03T21:38:50Z",
   "evidence_grade": "【已验证】本地文件解析事实",
   "report_date": "2026-12-03",
   "report_path": "/home/runner/work/ah-predictions/ah-predictions/reports/2026/12/2026-12-03.json",
@@ -28,31 +28,29 @@
       "severity": "info",
       "message": "报告已写明盘口核验各项场数，事实已抄录；不解释成因、不推断覆盖",
       "evidence": {
-        "no_pinnacle_and_asian<2": 15,
-        "no_quotes": 11,
-        "no_shared_book": 9,
-        "sources:1<2": 17,
-        "stale>1800s": 13,
-        "verified:0<1": 26
+        "no_pinnacle_and_asian<2": 16,
+        "no_shared_book": 13,
+        "sources:1<2": 16,
+        "stale>7200s": 16,
+        "verified:0<1": 29
       }
     }
   ],
   "candidate_coverage": {
-    "raw": "筛查上限 48 场；窗口内共发现 37 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；OddsPapi 赛程 acl_elite: 未取得赛程（HTTP 404）；OddsPapi 赛程 csl: 未取得赛程（HTTP 404）；盘口采集：oddspapi:historical_error(OddsPapiError) 17场；oddspapi:no_fixture_match 17场；盘口核验：no_pinnacle_and_asian<2 15场；no_quotes 11场；no_shared_book 9场；sources:1<2 17场；stale>1800s 13场；verified:0<1 26场。",
+    "raw": "筛查上限 48 场；窗口内共发现 29 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；OddsPapi 赛程 acl_elite: 未取得赛程（HTTP 404）；OddsPapi 赛程 csl: 未取得赛程（HTTP 404）；盘口采集：oddspapi:historical_error(OddsPapiError) 23场；oddspapi:no_fixture_match 4场；盘口核验：no_pinnacle_and_asian<2 16场；no_shared_book 13场；sources:1<2 16场；stale>7200s 16场；verified:0<1 29场。",
     "max_fixtures": 48,
-    "window_total": 37,
+    "window_total": 29,
     "not_covered_count": 0,
     "note": "只解析报告已写明的数字，不推断漏采原因"
   },
   "verification_facts": {
-    "raw": "no_pinnacle_and_asian<2 15场；no_quotes 11场；no_shared_book 9场；sources:1<2 17场；stale>1800s 13场；verified:0<1 26场",
+    "raw": "no_pinnacle_and_asian<2 16场；no_shared_book 13场；sources:1<2 16场；stale>7200s 16场；verified:0<1 29场",
     "items": {
-      "no_pinnacle_and_asian<2": 15,
-      "no_quotes": 11,
-      "no_shared_book": 9,
-      "sources:1<2": 17,
-      "stale>1800s": 13,
-      "verified:0<1": 26
+      "no_pinnacle_and_asian<2": 16,
+      "no_shared_book": 13,
+      "sources:1<2": 16,
+      "stale>7200s": 16,
+      "verified:0<1": 29
     },
     "note": "只抄录报告已写明的项目与场数，不解释成因、不推断数据充足"
   },
@@ -83,7 +81,7 @@
     },
     "snapshots_dir": "/home/runner/work/ah-predictions/ah-predictions/data/snapshots/odds",
     "snapshot_files": 29,
-    "snapshot_match_ids": 583,
+    "snapshot_match_ids": 603,
     "joinable_rows": 22,
     "odds_estimated_true": 0,
     "note": "joinable 仅指 match_id 同时出现在预测行与任一快照 csv；不代表已回填 CLV"
@@ -110,8 +108,8 @@
       "API-Football 未启用",
       "OddsPapi 赛程 acl_elite: 未取得赛程（HTTP 404）",
       "OddsPapi 赛程 csl: 未取得赛程（HTTP 404）",
-      "盘口采集：oddspapi:historical_error(OddsPapiError) 17场；oddspapi:no_fixture_match 17场",
-      "盘口核验：no_pinnacle_and_asian<2 15场；no_quotes 11场；no_shared_book 9场；sources:1<2 17场；stale>1800s 13场；verified:0<1 26场"
+      "盘口采集：oddspapi:historical_error(OddsPapiError) 23场；oddspapi:no_fixture_match 4场",
+      "盘口核验：no_pinnacle_and_asian<2 16场；no_shared_book 13场；sources:1<2 16场；stale>7200s 16场；verified:0<1 29场"
     ],
     "collection_errors": [],
     "note": "只列报告里已有的事实条目；不推断 0 场原因，不补造场次"
