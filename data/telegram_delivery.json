@@ -644,6 +644,23 @@
       "evidence": "Telegram sendMessage HTTP 200 / ok=true / message_id",
       "report_source": "fresh-artifact",
       "collect_result": "success"
+    },
+    {
+      "date": "2026-12-04",
+      "report_sha": "be633a912a3b5dbd",
+      "chat_id": "-1004312560482",
+      "status": "sent",
+      "message_ids": [
+        579
+      ],
+      "picks_count": 0,
+      "slot": "2",
+      "sent_at": "2026-12-04T04:23:42Z",
+      "run_id": "47263677016",
+      "report_path": "/home/runner/work/ah-predictions/ah-predictions/reports/2026/12/2026-12-04.json",
+      "evidence": "Telegram sendMessage HTTP 200 / ok=true / message_id",
+      "report_source": "fresh-artifact",
+      "collect_result": "success"
     }
   ]
 }
