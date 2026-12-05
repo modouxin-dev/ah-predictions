@@ -1,6 +1,6 @@
 {
   "probe": "data-source-runtime-selfcheck",
-  "checked_at": "2026-12-04T10:57:18Z",
+  "checked_at": "2026-12-05T03:23:49Z",
   "evidence_grade": "【运行时代理自检】",
   "sources": [
     {
