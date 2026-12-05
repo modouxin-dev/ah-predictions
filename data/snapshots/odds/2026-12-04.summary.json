@@ -1,15 +1,18 @@
 {
  "report_date": "2026-12-04",
- "updated_at": "2026-12-04T10:55:30Z",
+ "updated_at": "2026-12-05T01:38:28Z",
  "csv": "2026-12-04.csv",
  "matches_screened": 48,
  "skipped": [],
  "bookmakers": [
+  "198bet",
   "1xbet",
+  "3et",
   "betanything",
   "betonline",
   "coolbet",
   "crown",
+  "dafabet",
   "gtbets",
   "hkjc",
   "m8bet",
@@ -19,613 +22,28 @@
   "mybookieag",
   "nova88",
   "pinnacle",
-  "sbobet"
+  "ps3838",
+  "sabasports",
+  "sbobet",
+  "singbet"
  ],
  "counts": {
   "open": {
-   "missing": 9,
-   "single": 39
+   "single": 43,
+   "missing": 5
   },
   "report": {
-   "missing": 10,
-   "verified": 28,
-   "single": 10
+   "verified": 31,
+   "missing": 5,
+   "single": 12
   },
   "close": {
-   "missing": 6,
-   "pending": 42
+   "single": 8,
+   "missing": 8,
+   "pending": 32
   }
  },
  "matches": [
-  {
-   "match_id": "titan007-3116759",
-   "kickoff_utc": "2026-12-04T07:00:00Z",
-   "league_id": "",
-   "home": "阿尔巴尼亚女足",
-   "away": "泰国女足",
-   "list": "watchlist",
-   "kickoff_bjt": "2026-12-04 15:00",
-   "phases": {
-    "open": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "report": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "close": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    }
-   },
-   "cross_verification": {
-    "enabled": true,
-    "advisory_only": true,
-    "phases": {
-     "open": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "report": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     }
-    },
-    "active_stage": "report",
-    "verdict": "pending",
-    "advisory": "pending"
-   },
-   "deep_line": false
-  },
-  {
-   "match_id": "titan007-3119296",
-   "kickoff_utc": "2026-12-04T08:00:00Z",
-   "league_id": "",
-   "home": "吉尔吉斯斯坦女足U20",
-   "away": "俄罗斯女足U17",
-   "list": "watchlist",
-   "kickoff_bjt": "2026-12-04 16:00",
-   "phases": {
-    "open": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "report": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "close": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    }
-   },
-   "cross_verification": {
-    "enabled": true,
-    "advisory_only": true,
-    "phases": {
-     "open": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "report": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     }
-    },
-    "active_stage": "report",
-    "verdict": "pending",
-    "advisory": "pending"
-   },
-   "deep_line": false
-  },
-  {
-   "match_id": "infs-evt_CG843AP3",
-   "kickoff_utc": "2026-12-04T09:30:00Z",
-   "league_id": "j1",
-   "home": "FC Tokyo",
-   "away": "Kawasaki.F",
-   "list": "watchlist",
-   "kickoff_bjt": "2026-12-04 17:30",
-   "phases": {
-    "open": {
-     "verification": "single",
-     "books": 6,
-     "sources": {
-      "infersports": {
-       "line": -0.75,
-       "books": 6
-      }
-     },
-     "book_status": {
-      "single": 6
-     }
-    },
-    "report": {
-     "verification": "verified",
-     "books": 10,
-     "sources": {
-      "infersports": {
-       "line": -0.75,
-       "books": 6
-      },
-      "odds_api": {
-       "line": -0.75,
-       "books": 4
-      }
-     },
-     "book_status": {
-      "single": 13
-     }
-    },
-    "close": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    }
-   },
-   "cross_verification": {
-    "enabled": true,
-    "advisory_only": true,
-    "phases": {
-     "open": {
-      "status": "ok",
-      "passed": true,
-      "reasons": [],
-      "sources": [
-       "infersports"
-      ],
-      "bookmakers_on_main": [
-       "crown",
-       "hkjc",
-       "m8bet",
-       "macau",
-       "nova88",
-       "sbobet"
-      ],
-      "verified_books": [],
-      "pinnacle_or_asian": true,
-      "stale_age_s": 405903,
-      "stale_detail": [
-       {
-        "book": "crown",
-        "source": "infersports",
-        "age_s": 405903
-       },
-       {
-        "book": "hkjc",
-        "source": "infersports",
-        "age_s": 87226
-       },
-       {
-        "book": "m8bet",
-        "source": "infersports",
-        "age_s": 275027
-       },
-       {
-        "book": "macau",
-        "source": "infersports",
-        "age_s": 312302
-       },
-       {
-        "book": "nova88",
-        "source": "infersports",
-        "age_s": 278411
-       },
-       {
-        "book": "sbobet",
-        "source": "infersports",
-        "age_s": 293069
-       }
-      ],
-      "freshness": "ok",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": -0.75
-     },
-     "report": {
-      "status": "fail",
-      "passed": false,
-      "reasons": [
-       "verified:0<1",
-       "no_shared_book"
-      ],
-      "sources": [
-       "infersports",
-       "odds_api"
-      ],
-      "bookmakers_on_main": [
-       "betanything",
-       "betonline",
-       "crown",
-       "hkjc",
-       "m8bet",
-       "macau",
-       "matchbook",
-       "nova88",
-       "pinnacle",
-       "sbobet"
-      ],
-      "verified_books": [],
-      "pinnacle_or_asian": true,
-      "stale_age_s": 540,
-      "stale_detail": [
-       {
-        "book": "pinnacle",
-        "source": "odds_api",
-        "age_s": 540
-       }
-      ],
-      "freshness": "ok",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": -0.75
-     },
-     "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     }
-    },
-    "active_stage": "report",
-    "verdict": "review",
-    "advisory": "review"
-   },
-   "deep_line": false
-  },
-  {
-   "match_id": "titan007-3000563",
-   "kickoff_utc": "2026-12-04T09:30:00Z",
-   "league_id": "j1",
-   "home": "FC东京",
-   "away": "川崎前锋",
-   "list": "watchlist",
-   "kickoff_bjt": "2026-12-04 17:30",
-   "phases": {
-    "open": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "report": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "close": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    }
-   },
-   "cross_verification": {
-    "enabled": true,
-    "advisory_only": true,
-    "phases": {
-     "open": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "report": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     }
-    },
-    "active_stage": "report",
-    "verdict": "pending",
-    "advisory": "pending"
-   },
-   "deep_line": false
-  },
-  {
-   "match_id": "titan007-3117579",
-   "kickoff_utc": "2026-12-04T10:00:00Z",
-   "league_id": "",
-   "home": "英格兰女足U19",
-   "away": "丹麦女足U19",
-   "list": "watchlist",
-   "kickoff_bjt": "2026-12-04 18:00",
-   "phases": {
-    "open": {
-     "verification": "single",
-     "books": 1,
-     "sources": {
-      "infersports": {
-       "line": -0.25,
-       "books": 1
-      }
-     },
-     "book_status": {
-      "single": 1
-     }
-    },
-    "report": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "close": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    }
-   },
-   "cross_verification": {
-    "enabled": true,
-    "advisory_only": true,
-    "phases": {
-     "open": {
-      "status": "fail",
-      "passed": false,
-      "reasons": [
-       "books:1<2"
-      ],
-      "sources": [
-       "infersports"
-      ],
-      "bookmakers_on_main": [
-       "macau"
-      ],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": 60318,
-      "stale_detail": [
-       {
-        "book": "macau",
-        "source": "infersports",
-        "age_s": 60318
-       }
-      ],
-      "freshness": "ok",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": -0.25
-     },
-     "report": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     }
-    },
-    "active_stage": "report",
-    "verdict": "pending",
-    "advisory": "pending"
-   },
-   "deep_line": false
-  },
-  {
-   "match_id": "titan007-3117578",
-   "kickoff_utc": "2026-12-04T10:30:00Z",
-   "league_id": "",
-   "home": "缅甸女足",
-   "away": "中国香港女足",
-   "list": "watchlist",
-   "kickoff_bjt": "2026-12-04 18:30",
-   "phases": {
-    "open": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "report": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    },
-    "close": {
-     "verification": "missing",
-     "books": 0,
-     "sources": {},
-     "book_status": {}
-    }
-   },
-   "cross_verification": {
-    "enabled": true,
-    "advisory_only": true,
-    "phases": {
-     "open": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "report": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     },
-     "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
-      "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
-      "shared_book": false,
-      "main_line": null
-     }
-    },
-    "active_stage": "report",
-    "verdict": "pending",
-    "advisory": "pending"
-   },
-   "deep_line": false
-  },
   {
    "match_id": "infs-evt_VE4NCKS2",
    "kickoff_utc": "2026-12-04T12:40:00Z",
@@ -666,7 +84,17 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "single",
+     "books": 7,
+     "sources": {
+      "oddspapi": {
+       "line": -0.5,
+       "books": 7
+      }
+     },
+     "book_status": {
+      "single": 7
+     }
     }
    },
    "cross_verification": {
@@ -690,37 +118,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 477318,
+      "stale_age_s": 502122,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 477318
+        "age_s": 502122
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60187
+        "age_s": 84991
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 331299
+        "age_s": 356103
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312331
+        "age_s": 337135
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 332118
+        "age_s": 356922
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 369925
+        "age_s": 394729
        }
       ],
       "freshness": "ok",
@@ -750,12 +178,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 535,
+      "stale_age_s": 555,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 535
+        "age_s": 555
        }
       ],
       "freshness": "ok",
@@ -764,21 +192,42 @@
       "main_line": -0.75
      },
      "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>1800s"
+      ],
+      "sources": [
+       "oddspapi"
+      ],
+      "bookmakers_on_main": [
+       "198bet",
+       "3et",
+       "dafabet",
+       "pinnacle",
+       "ps3838",
+       "sbobet",
+       "singbet"
+      ],
       "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
+      "pinnacle_or_asian": true,
+      "stale_age_s": 46581,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "oddspapi",
+        "age_s": 46581
+       }
+      ],
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
-      "main_line": null
+      "main_line": -0.5
      }
     },
-    "active_stage": "report",
+    "active_stage": "close",
     "verdict": "review",
     "advisory": "review"
    },
@@ -806,7 +255,10 @@
      "book_status": {}
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -889,7 +341,7 @@
      "books": 6,
      "sources": {
       "infersports": {
-       "line": 0.75,
+       "line": 0.5,
        "books": 6
       }
      },
@@ -898,7 +350,10 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -922,37 +377,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 477313,
+      "stale_age_s": 502117,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 477313
+        "age_s": 502117
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 331299
+        "age_s": 356103
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312331
+        "age_s": 337135
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 332117
+        "age_s": 356921
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 369925
+        "age_s": 394729
        }
       ],
       "freshness": "ok",
@@ -981,43 +436,43 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4391,
+      "stale_age_s": 2180,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 374
+        "age_s": 2180
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 2140
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 268
+        "age_s": 287
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 2147
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 259
+        "age_s": 276
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 397
+        "age_s": 258
        }
       ],
       "freshness": "stale_downgrade",
       "deep_line": false,
       "shared_book": false,
-      "main_line": 0.75
+      "main_line": 0.5
      },
      "close": {
       "status": "pending",
@@ -1062,7 +517,10 @@
      "book_status": {}
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -1145,7 +603,7 @@
      "books": 6,
      "sources": {
       "infersports": {
-       "line": 0.5,
+       "line": 0.75,
        "books": 6
       }
      },
@@ -1154,7 +612,17 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "oddspapi": {
+       "line": 0.75,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
     }
    },
    "cross_verification": {
@@ -1178,37 +646,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 87214,
+      "stale_age_s": 112018,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 59421
+        "age_s": 84225
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 87214
+        "age_s": 112018
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 85605
+        "age_s": 110409
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 60241
+        "age_s": 85045
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 86840
+        "age_s": 111644
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 8990
+        "age_s": 33794
        }
       ],
       "freshness": "ok",
@@ -1222,7 +690,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports"
@@ -1237,60 +705,80 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4391,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 773
+        "age_s": 5234
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 395
+        "age_s": 3023
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 3620
+        "age_s": 2798
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 675
+        "age_s": 283
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 491
+        "age_s": 2987
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": 0.75
      },
      "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>1800s"
+      ],
+      "sources": [
+       "oddspapi"
+      ],
+      "bookmakers_on_main": [
+       "198bet",
+       "3et",
+       "pinnacle",
+       "ps3838",
+       "sbobet",
+       "singbet"
+      ],
       "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
+      "pinnacle_or_asian": true,
+      "stale_age_s": 47029,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "oddspapi",
+        "age_s": 47029
+       }
+      ],
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
-      "main_line": null
+      "main_line": 0.75
      }
     },
-    "active_stage": "report",
+    "active_stage": "close",
     "verdict": "review",
     "advisory": "review"
    },
@@ -1318,7 +806,10 @@
      "book_status": {}
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -1401,7 +892,7 @@
      "books": 6,
      "sources": {
       "infersports": {
-       "line": -1.75,
+       "line": -2.0,
        "books": 6
       }
      },
@@ -1410,7 +901,10 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -1434,37 +928,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 382524,
+      "stale_age_s": 407328,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 382524
+        "age_s": 407328
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60187
+        "age_s": 84991
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 331299
+        "age_s": 356103
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312331
+        "age_s": 337135
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 332117
+        "age_s": 356921
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 369925
+        "age_s": 394729
        }
       ],
       "freshness": "ok",
@@ -1478,7 +972,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s",
+       "stale>7200s",
        "deep_line"
       ],
       "sources": [
@@ -1494,43 +988,43 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4391,
+      "stale_age_s": 11771,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 180
+        "age_s": 11771
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 10531
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 268
+        "age_s": 710
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 4714
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 259
+        "age_s": 1756
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 491
+        "age_s": 644
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": true,
       "shared_book": false,
-      "main_line": -1.75
+      "main_line": -2.0
      },
      "close": {
       "status": "pending",
@@ -1575,7 +1069,10 @@
      "book_status": {}
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -1667,7 +1164,17 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "single",
+     "books": 5,
+     "sources": {
+      "oddspapi": {
+       "line": 2.25,
+       "books": 5
+      }
+     },
+     "book_status": {
+      "single": 5
+     }
     }
    },
    "cross_verification": {
@@ -1691,37 +1198,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 87214,
+      "stale_age_s": 112018,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 59419
+        "age_s": 84223
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 87214
+        "age_s": 112018
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 85605
+        "age_s": 110409
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 60241
+        "age_s": 85045
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 86691
+        "age_s": 111495
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 8990
+        "age_s": 33794
        }
       ],
       "freshness": "ok",
@@ -1735,7 +1242,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s",
+       "stale>7200s",
        "deep_line"
       ],
       "sources": [
@@ -1751,60 +1258,100 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4391,
+      "stale_age_s": 21793,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 749
+        "age_s": 21793
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 21358
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 395
+        "age_s": 3939
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 680
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 675
+        "age_s": 7071
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 491
+        "age_s": 3560
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": true,
       "shared_book": false,
       "main_line": 2.0
      },
      "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>1800s",
+       "deep_line"
+      ],
+      "sources": [
+       "oddspapi"
+      ],
+      "bookmakers_on_main": [
+       "198bet",
+       "3et",
+       "sabasports",
+       "sbobet",
+       "singbet"
+      ],
       "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
+      "pinnacle_or_asian": true,
+      "stale_age_s": 37969,
+      "stale_detail": [
+       {
+        "book": "198bet",
+        "source": "oddspapi",
+        "age_s": 36722
+       },
+       {
+        "book": "3et",
+        "source": "oddspapi",
+        "age_s": 37969
+       },
+       {
+        "book": "sabasports",
+        "source": "oddspapi",
+        "age_s": 36443
+       },
+       {
+        "book": "sbobet",
+        "source": "oddspapi",
+        "age_s": 36378
+       },
+       {
+        "book": "singbet",
+        "source": "oddspapi",
+        "age_s": 37693
+       }
+      ],
+      "freshness": "stale_withdraw",
+      "deep_line": true,
       "shared_book": false,
-      "main_line": null
+      "main_line": 2.25
      }
     },
-    "active_stage": "report",
+    "active_stage": "close",
     "verdict": "review",
     "advisory": "review"
    },
@@ -1832,7 +1379,10 @@
      "book_status": {}
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -1915,7 +1465,7 @@
      "books": 6,
      "sources": {
       "infersports": {
-       "line": 0.0,
+       "line": -0.25,
        "books": 6
       }
      },
@@ -1924,7 +1474,10 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -1948,37 +1501,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 477306,
+      "stale_age_s": 502110,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 477306
+        "age_s": 502110
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 331299
+        "age_s": 356103
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312331
+        "age_s": 337135
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 332114
+        "age_s": 356918
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 369925
+        "age_s": 394729
        }
       ],
       "freshness": "ok",
@@ -1992,7 +1545,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports"
@@ -2007,43 +1560,43 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4391,
+      "stale_age_s": 12786,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 722
+        "age_s": 3314
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 12727
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 257
+        "age_s": 7494
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 519
+        "age_s": 12786
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 165
+        "age_s": -5
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 491
+        "age_s": 2987
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
-      "main_line": 0.0
+      "main_line": -0.25
      },
      "close": {
       "status": "pending",
@@ -2090,11 +1643,11 @@
     },
     "report": {
      "verification": "verified",
-     "books": 13,
+     "books": 12,
      "sources": {
       "infersports": {
        "line": -2.5,
-       "books": 6
+       "books": 5
       },
       "odds_api": {
        "line": -2.5,
@@ -2102,11 +1655,21 @@
       }
      },
      "book_status": {
-      "single": 13
+      "single": 12
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "single",
+     "books": 8,
+     "sources": {
+      "oddspapi": {
+       "line": -2.25,
+       "books": 8
+      }
+     },
+     "book_status": {
+      "single": 8
+     }
     }
    },
    "cross_verification": {
@@ -2130,37 +1693,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 964820,
+      "stale_age_s": 989624,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 605415
+        "age_s": 630219
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 87226
+        "age_s": 112030
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 961725
+        "age_s": 986529
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312196
+        "age_s": 337000
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 964820
+        "age_s": 989624
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 926438
+        "age_s": 951242
        }
       ],
       "freshness": "ok",
@@ -2186,7 +1749,6 @@
        "coolbet",
        "crown",
        "gtbets",
-       "hkjc",
        "m8bet",
        "macau",
        "marathonbet",
@@ -2197,12 +1759,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 443,
+      "stale_age_s": 444,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 443
+        "age_s": 444
        }
       ],
       "freshness": "ok",
@@ -2211,21 +1773,44 @@
       "main_line": -2.5
      },
      "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>1800s",
+       "deep_line"
+      ],
+      "sources": [
+       "oddspapi"
+      ],
+      "bookmakers_on_main": [
+       "198bet",
+       "3et",
+       "dafabet",
+       "pinnacle",
+       "ps3838",
+       "sabasports",
+       "sbobet",
+       "singbet"
+      ],
       "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
-      "deep_line": false,
+      "pinnacle_or_asian": true,
+      "stale_age_s": 22036,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "oddspapi",
+        "age_s": 22036
+       }
+      ],
+      "freshness": "stale_withdraw",
+      "deep_line": true,
       "shared_book": false,
-      "main_line": null
+      "main_line": -2.25
      }
     },
-    "active_stage": "report",
+    "active_stage": "close",
     "verdict": "review",
     "advisory": "review"
    },
@@ -2271,7 +1856,17 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "single",
+     "books": 8,
+     "sources": {
+      "oddspapi": {
+       "line": 0.5,
+       "books": 8
+      }
+     },
+     "book_status": {
+      "single": 8
+     }
     }
    },
    "cross_verification": {
@@ -2295,37 +1890,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 1005734,
+      "stale_age_s": 1030538,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 956983
+        "age_s": 981787
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 87214
+        "age_s": 112018
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 987134
+        "age_s": 1011938
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312147
+        "age_s": 336951
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 1005734
+        "age_s": 1030538
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 907302
+        "age_s": 932106
        }
       ],
       "freshness": "ok",
@@ -2370,21 +1965,43 @@
       "main_line": 0.75
      },
      "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>1800s"
+      ],
+      "sources": [
+       "oddspapi"
+      ],
+      "bookmakers_on_main": [
+       "198bet",
+       "3et",
+       "dafabet",
+       "pinnacle",
+       "ps3838",
+       "sabasports",
+       "sbobet",
+       "singbet"
+      ],
       "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
+      "pinnacle_or_asian": true,
+      "stale_age_s": 21135,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "oddspapi",
+        "age_s": 21135
+       }
+      ],
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
-      "main_line": null
+      "main_line": 0.5
      }
     },
-    "active_stage": "report",
+    "active_stage": "close",
     "verdict": "review",
     "advisory": "review"
    },
@@ -2430,7 +2047,17 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "single",
+     "books": 7,
+     "sources": {
+      "oddspapi": {
+       "line": 1.5,
+       "books": 7
+      }
+     },
+     "book_status": {
+      "single": 7
+     }
     }
    },
    "cross_verification": {
@@ -2454,37 +2081,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 954525,
+      "stale_age_s": 979329,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 862959
+        "age_s": 887763
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 87216
+        "age_s": 112020
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 930758
+        "age_s": 955562
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312113
+        "age_s": 336917
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 954525
+        "age_s": 979329
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 409770
+        "age_s": 434574
        }
       ],
       "freshness": "ok",
@@ -2514,12 +2141,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 405,
+      "stale_age_s": 401,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 405
+        "age_s": 401
        }
       ],
       "freshness": "ok",
@@ -2528,21 +2155,42 @@
       "main_line": 1.25
      },
      "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>1800s"
+      ],
+      "sources": [
+       "oddspapi"
+      ],
+      "bookmakers_on_main": [
+       "198bet",
+       "3et",
+       "pinnacle",
+       "ps3838",
+       "sabasports",
+       "sbobet",
+       "singbet"
+      ],
       "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
+      "pinnacle_or_asian": true,
+      "stale_age_s": 21106,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "oddspapi",
+        "age_s": 21106
+       }
+      ],
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
-      "main_line": null
+      "main_line": 1.5
      }
     },
-    "active_stage": "report",
+    "active_stage": "close",
     "verdict": "review",
     "advisory": "review"
    },
@@ -2588,7 +2236,17 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "single",
+     "books": 8,
+     "sources": {
+      "oddspapi": {
+       "line": 0.0,
+       "books": 8
+      }
+     },
+     "book_status": {
+      "single": 8
+     }
     }
    },
    "cross_verification": {
@@ -2611,32 +2269,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 392420,
+      "stale_age_s": 417224,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 392420
+        "age_s": 417224
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387750
+        "age_s": 412554
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321022
+        "age_s": 345826
        }
       ],
       "freshness": "ok",
@@ -2666,12 +2324,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 361,
+      "stale_age_s": 359,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 361
+        "age_s": 359
        }
       ],
       "freshness": "ok",
@@ -2680,21 +2338,43 @@
       "main_line": 0.25
      },
      "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>1800s"
+      ],
+      "sources": [
+       "oddspapi"
+      ],
+      "bookmakers_on_main": [
+       "198bet",
+       "3et",
+       "dafabet",
+       "pinnacle",
+       "ps3838",
+       "sabasports",
+       "sbobet",
+       "singbet"
+      ],
       "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
+      "pinnacle_or_asian": true,
+      "stale_age_s": 20314,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "oddspapi",
+        "age_s": 20314
+       }
+      ],
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
-      "main_line": null
+      "main_line": 0.0
      }
     },
-    "active_stage": "report",
+    "active_stage": "close",
     "verdict": "review",
     "advisory": "review"
    },
@@ -2740,7 +2420,17 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "single",
+     "books": 7,
+     "sources": {
+      "oddspapi": {
+       "line": -0.75,
+       "books": 7
+      }
+     },
+     "book_status": {
+      "single": 7
+     }
     }
    },
    "cross_verification": {
@@ -2764,37 +2454,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 966855,
+      "stale_age_s": 991659,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 951000
+        "age_s": 975804
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 87219
+        "age_s": 112023
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 966285
+        "age_s": 991089
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312461
+        "age_s": 337265
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 966855
+        "age_s": 991659
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 921965
+        "age_s": 946769
        }
       ],
       "freshness": "ok",
@@ -2826,12 +2516,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 380,
+      "stale_age_s": 382,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 380
+        "age_s": 382
        }
       ],
       "freshness": "ok",
@@ -2840,21 +2530,42 @@
       "main_line": -0.5
      },
      "close": {
-      "status": "pending",
-      "passed": null,
-      "reasons": [],
-      "sources": [],
-      "bookmakers_on_main": [],
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>1800s"
+      ],
+      "sources": [
+       "oddspapi"
+      ],
+      "bookmakers_on_main": [
+       "198bet",
+       "3et",
+       "pinnacle",
+       "ps3838",
+       "sabasports",
+       "sbobet",
+       "singbet"
+      ],
       "verified_books": [],
-      "pinnacle_or_asian": false,
-      "stale_age_s": null,
-      "freshness": "pending",
+      "pinnacle_or_asian": true,
+      "stale_age_s": 20264,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "oddspapi",
+        "age_s": 20264
+       }
+      ],
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
-      "main_line": null
+      "main_line": -0.5
      }
     },
-    "active_stage": "report",
+    "active_stage": "close",
     "verdict": "review",
     "advisory": "review"
    },
@@ -2920,37 +2631,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 405915,
+      "stale_age_s": 430719,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 405915
+        "age_s": 430719
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60205
+        "age_s": 85009
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 275027
+        "age_s": 299831
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312302
+        "age_s": 337106
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 278407
+        "age_s": 303211
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 292107
+        "age_s": 316911
        }
       ],
       "freshness": "ok",
@@ -2964,7 +2675,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports"
@@ -2979,40 +2690,40 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4391,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 735
+        "age_s": 15283
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 3682
+        "age_s": 28486
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 781
+        "age_s": 13047
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 2460
+        "age_s": 27264
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": 0.75
@@ -3062,7 +2773,7 @@
     },
     "report": {
      "verification": "verified",
-     "books": 11,
+     "books": 12,
      "sources": {
       "infersports": {
        "line": 0.0,
@@ -3070,11 +2781,11 @@
       },
       "odds_api": {
        "line": 0.0,
-       "books": 5
+       "books": 6
       }
      },
      "book_status": {
-      "single": 12
+      "single": 13
      }
     },
     "close": {
@@ -3102,37 +2813,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 405925,
+      "stale_age_s": 430729,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 405925
+        "age_s": 430729
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60205
+        "age_s": 85009
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 275027
+        "age_s": 299831
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312302
+        "age_s": 337106
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 278405
+        "age_s": 303209
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 293069
+        "age_s": 317873
        }
       ],
       "freshness": "ok",
@@ -3160,18 +2871,19 @@
        "m8bet",
        "macau",
        "marathonbet",
+       "matchbook",
        "nova88",
        "pinnacle",
        "sbobet"
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 539,
+      "stale_age_s": -126,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 539
+        "age_s": -126
        }
       ],
       "freshness": "ok",
@@ -3260,37 +2972,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 406368,
+      "stale_age_s": 431172,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 364218
+        "age_s": 389022
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 186200
+        "age_s": 211004
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312047
+        "age_s": 336851
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 186726
+        "age_s": 211530
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 406368
+        "age_s": 431172
        }
       ],
       "freshness": "ok",
@@ -3304,7 +3016,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports"
@@ -3319,43 +3031,355 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4392,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 23457
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 21962
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 3675
+        "age_s": 733
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 4392
+        "age_s": 11688
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 2460
+        "age_s": 7376
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": -0.5
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_PYM44TWS",
+   "kickoff_utc": "2026-12-05T05:00:00Z",
+   "league_id": "k1",
+   "home": "Anyang FC",
+   "away": "Gwangju FC",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-05 13:00",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 5,
+     "sources": {
+      "infersports": {
+       "line": -0.5,
+       "books": 5
+      }
+     },
+     "book_status": {
+      "single": 5
+     }
+    },
+    "report": {
+     "verification": "verified",
+     "books": 8,
+     "sources": {
+      "infersports": {
+       "line": -0.5,
+       "books": 5
+      },
+      "odds_api": {
+       "line": -0.5,
+       "books": 3
+      }
+     },
+     "book_status": {
+      "single": 11
+     }
+    },
+    "close": {
+     "verification": "pending"
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 431411,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 389018
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 211004
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 336851
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 211534
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 431411
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -0.5
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "verified:0<1",
+       "no_shared_book"
+      ],
+      "sources": [
+       "infersports",
+       "odds_api"
+      ],
+      "bookmakers_on_main": [
+       "betonline",
+       "crown",
+       "m8bet",
+       "macau",
+       "matchbook",
+       "nova88",
+       "pinnacle",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": -176,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "odds_api",
+        "age_s": -176
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -0.5
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_T9PSY068",
+   "kickoff_utc": "2026-12-05T05:00:00Z",
+   "league_id": "j1",
+   "home": "Urawa Red Diamond",
+   "away": "Nagoya Grampus Eight",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-05 13:00",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": -0.25,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "report": {
+     "verification": "verified",
+     "books": 8,
+     "sources": {
+      "infersports": {
+       "line": -0.25,
+       "books": 6
+      },
+      "odds_api": {
+       "line": -0.25,
+       "books": 2
+      }
+     },
+     "book_status": {
+      "single": 11
+     }
+    },
+    "close": {
+     "verification": "pending"
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 430709,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 430709
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 84992
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 299831
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 337106
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 303205
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 316911
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -0.25
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "verified:0<1",
+       "no_shared_book"
+      ],
+      "sources": [
+       "infersports",
+       "odds_api"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "matchbook",
+       "nova88",
+       "pinnacle",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": -126,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "odds_api",
+        "age_s": -126
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -0.25
      },
      "close": {
       "status": "pending",
@@ -3442,37 +3466,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 366241,
+      "stale_age_s": 391045,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 365408
+        "age_s": 390212
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 87226
+        "age_s": 112030
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 363757
+        "age_s": 388561
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312567
+        "age_s": 337371
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 366241
+        "age_s": 391045
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 316069
+        "age_s": 340873
        }
       ],
       "freshness": "ok",
@@ -3486,7 +3510,7 @@
       "reasons": [
        "verified:0<1",
        "no_shared_book",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports",
@@ -3507,47 +3531,47 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4391,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": -193
+        "age_s": 11058
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": -157
+        "age_s": 11080
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 2460
+        "age_s": 1202
        },
        {
         "book": "betanything",
         "source": "odds_api",
-        "age_s": 348
+        "age_s": 353
        },
        {
         "book": "betonline",
         "source": "odds_api",
-        "age_s": 373
+        "age_s": 342
        },
        {
         "book": "gtbets",
@@ -3557,15 +3581,15 @@
        {
         "book": "matchbook",
         "source": "odds_api",
-        "age_s": 347
+        "age_s": 354
        },
        {
         "book": "mybookieag",
         "source": "odds_api",
-        "age_s": 380
+        "age_s": 462
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": 0.25
@@ -3654,32 +3678,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 392399,
+      "stale_age_s": 417203,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 392399
+        "age_s": 417203
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387729
+        "age_s": 412533
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321446
+        "age_s": 346250
        }
       ],
       "freshness": "ok",
@@ -3710,12 +3734,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 361,
+      "stale_age_s": 359,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 361
+        "age_s": 359
        }
       ],
       "freshness": "ok",
@@ -3807,32 +3831,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 392401,
+      "stale_age_s": 417205,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 392401
+        "age_s": 417205
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387736
+        "age_s": 412540
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321022
+        "age_s": 345826
        }
       ],
       "freshness": "ok",
@@ -3865,12 +3889,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 361,
+      "stale_age_s": 359,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 361
+        "age_s": 359
        }
       ],
       "freshness": "ok",
@@ -3962,32 +3986,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 392409,
+      "stale_age_s": 417213,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 392409
+        "age_s": 417213
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387743
+        "age_s": 412547
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321446
+        "age_s": 346250
        }
       ],
       "freshness": "ok",
@@ -4017,12 +4041,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 361,
+      "stale_age_s": 359,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 361
+        "age_s": 359
        }
       ],
       "freshness": "ok",
@@ -4114,32 +4138,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 392424,
+      "stale_age_s": 417228,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 392424
+        "age_s": 417228
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387720
+        "age_s": 412524
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321446
+        "age_s": 346250
        }
       ],
       "freshness": "ok",
@@ -4169,12 +4193,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 361,
+      "stale_age_s": 359,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 361
+        "age_s": 359
        }
       ],
       "freshness": "ok",
@@ -4267,37 +4291,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 966849,
+      "stale_age_s": 991653,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 862954
+        "age_s": 887758
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 966285
+        "age_s": 991089
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312461
+        "age_s": 337265
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 966849
+        "age_s": 991653
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 921965
+        "age_s": 946769
        }
       ],
       "freshness": "ok",
@@ -4328,12 +4352,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 380,
+      "stale_age_s": 382,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 380
+        "age_s": 382
        }
       ],
       "freshness": "ok",
@@ -4426,37 +4450,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 1005734,
+      "stale_age_s": 1030538,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 957001
+        "age_s": 981805
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60205
+        "age_s": 85009
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 987134
+        "age_s": 1011938
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312147
+        "age_s": 336951
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 1005734
+        "age_s": 1030538
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 907302
+        "age_s": 932106
        }
       ],
       "freshness": "ok",
@@ -4585,37 +4609,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 964812,
+      "stale_age_s": 989616,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 951024
+        "age_s": 975828
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60170
+        "age_s": 84974
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 961725
+        "age_s": 986529
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312196
+        "age_s": 337000
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 964812
+        "age_s": 989616
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 926682
+        "age_s": 951486
        }
       ],
       "freshness": "ok",
@@ -4629,7 +4653,7 @@
       "reasons": [
        "verified:0<1",
        "no_shared_book",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports",
@@ -4648,55 +4672,55 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4392,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 18321
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 4392
+        "age_s": 18386
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 2460
+        "age_s": 1202
        },
        {
         "book": "betonline",
         "source": "odds_api",
-        "age_s": 486
+        "age_s": 479
        },
        {
         "book": "gtbets",
         "source": "odds_api",
-        "age_s": 448
+        "age_s": 488
        },
        {
         "book": "matchbook",
         "source": "odds_api",
-        "age_s": 458
+        "age_s": 442
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": -0.5
@@ -4786,37 +4810,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 964806,
+      "stale_age_s": 989610,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 862939
+        "age_s": 887743
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 961725
+        "age_s": 986529
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312196
+        "age_s": 337000
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 964806
+        "age_s": 989610
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 926682
+        "age_s": 951486
        }
       ],
       "freshness": "ok",
@@ -4849,12 +4873,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 443,
+      "stale_age_s": 444,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 443
+        "age_s": 444
        }
       ],
       "freshness": "ok",
@@ -4907,7 +4931,7 @@
     },
     "report": {
      "verification": "verified",
-     "books": 7,
+     "books": 8,
      "sources": {
       "infersports": {
        "line": -1.25,
@@ -4915,7 +4939,7 @@
       },
       "odds_api": {
        "line": -1.25,
-       "books": 1
+       "books": 2
       }
      },
      "book_status": {
@@ -4947,37 +4971,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 964808,
+      "stale_age_s": 989612,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 956951
+        "age_s": 981755
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 961725
+        "age_s": 986529
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312196
+        "age_s": 337000
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 964808
+        "age_s": 989612
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 926682
+        "age_s": 951486
        }
       ],
       "freshness": "ok",
@@ -4990,8 +5014,7 @@
       "passed": false,
       "reasons": [
        "verified:0<1",
-       "no_shared_book",
-       "stale>1800s"
+       "no_shared_book"
       ],
       "sources": [
        "infersports",
@@ -5004,49 +5027,20 @@
        "macau",
        "matchbook",
        "nova88",
+       "pinnacle",
        "sbobet"
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4392,
+      "stale_age_s": 444,
       "stale_detail": [
        {
-        "book": "crown",
-        "source": "infersports",
-        "age_s": 4391
-       },
-       {
-        "book": "hkjc",
-        "source": "infersports",
-        "age_s": 4391
-       },
-       {
-        "book": "m8bet",
-        "source": "infersports",
-        "age_s": 4391
-       },
-       {
-        "book": "macau",
-        "source": "infersports",
-        "age_s": 4391
-       },
-       {
-        "book": "nova88",
-        "source": "infersports",
-        "age_s": 4392
-       },
-       {
-        "book": "sbobet",
-        "source": "infersports",
-        "age_s": 2460
-       },
-       {
-        "book": "matchbook",
+        "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 458
+        "age_s": 444
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "ok",
       "deep_line": false,
       "shared_book": false,
       "main_line": -1.25
@@ -5136,37 +5130,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 964804,
+      "stale_age_s": 989608,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 862922
+        "age_s": 887726
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 961725
+        "age_s": 986529
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312196
+        "age_s": 337000
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 964804
+        "age_s": 989608
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 926682
+        "age_s": 951486
        }
       ],
       "freshness": "ok",
@@ -5180,7 +5174,7 @@
       "reasons": [
        "verified:0<1",
        "no_shared_book",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports",
@@ -5200,60 +5194,60 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4392,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 7319
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 14284
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 733
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 4392
+        "age_s": 14317
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 2460
+        "age_s": 27264
        },
        {
         "book": "1xbet",
         "source": "odds_api",
-        "age_s": 492
+        "age_s": 441
        },
        {
         "book": "betonline",
         "source": "odds_api",
-        "age_s": 486
+        "age_s": 479
        },
        {
         "book": "marathonbet",
         "source": "odds_api",
-        "age_s": 468
+        "age_s": 443
        },
        {
         "book": "matchbook",
         "source": "odds_api",
-        "age_s": 458
+        "age_s": 442
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": 0.0
@@ -5343,37 +5337,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 964810,
+      "stale_age_s": 989614,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 956995
+        "age_s": 981799
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 961725
+        "age_s": 986529
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312196
+        "age_s": 337000
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 964810
+        "age_s": 989614
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 926682
+        "age_s": 951486
        }
       ],
       "freshness": "ok",
@@ -5405,12 +5399,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 443,
+      "stale_age_s": 444,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 443
+        "age_s": 444
        }
       ],
       "freshness": "ok",
@@ -5502,32 +5496,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 391518,
+      "stale_age_s": 416322,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 391518
+        "age_s": 416322
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387687
+        "age_s": 412491
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321446
+        "age_s": 346250
        }
       ],
       "freshness": "ok",
@@ -5557,12 +5551,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 361,
+      "stale_age_s": 359,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 361
+        "age_s": 359
        }
       ],
       "freshness": "ok",
@@ -5650,32 +5644,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 391516,
+      "stale_age_s": 416320,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 391516
+        "age_s": 416320
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387667
+        "age_s": 412471
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 320001
+        "age_s": 344805
        }
       ],
       "freshness": "ok",
@@ -5689,7 +5683,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports"
@@ -5703,35 +5697,35 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4392,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 15283
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 4392
+        "age_s": 13078
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 2460
+        "age_s": 27264
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": -0.5
@@ -5821,37 +5815,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 366204,
+      "stale_age_s": 391008,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 364519
+        "age_s": 389323
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 363757
+        "age_s": 388561
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312567
+        "age_s": 337371
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 366204
+        "age_s": 391008
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 317229
+        "age_s": 342033
        }
       ],
       "freshness": "ok",
@@ -5882,12 +5876,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 347,
+      "stale_age_s": 342,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 347
+        "age_s": 342
        }
       ],
       "freshness": "ok",
@@ -5980,37 +5974,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 366198,
+      "stale_age_s": 391002,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 364525
+        "age_s": 389329
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60205
+        "age_s": 85009
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 363757
+        "age_s": 388561
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312567
+        "age_s": 337371
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 366198
+        "age_s": 391002
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 317229
+        "age_s": 342033
        }
       ],
       "freshness": "ok",
@@ -6045,12 +6039,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 347,
+      "stale_age_s": 342,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 347
+        "age_s": 342
        }
       ],
       "freshness": "ok",
@@ -6138,32 +6132,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 391526,
+      "stale_age_s": 416330,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 391526
+        "age_s": 416330
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387681
+        "age_s": 412485
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321446
+        "age_s": 346250
        }
       ],
       "freshness": "ok",
@@ -6177,7 +6171,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports"
@@ -6191,35 +6185,35 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4392,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 15109
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 693
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 4392
+        "age_s": 13078
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 2460
+        "age_s": 1202
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": 0.25
@@ -6309,37 +6303,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 366213,
+      "stale_age_s": 391017,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 364506
+        "age_s": 389310
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 363757
+        "age_s": 388561
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312567
+        "age_s": 337371
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 366213
+        "age_s": 391017
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 317229
+        "age_s": 342033
        }
       ],
       "freshness": "ok",
@@ -6370,12 +6364,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 347,
+      "stale_age_s": 342,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 347
+        "age_s": 342
        }
       ],
       "freshness": "ok",
@@ -6463,32 +6457,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 391519,
+      "stale_age_s": 416323,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 391519
+        "age_s": 416323
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387673
+        "age_s": 412477
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321446
+        "age_s": 346250
        }
       ],
       "freshness": "ok",
@@ -6502,7 +6496,7 @@
       "reasons": [
        "sources:1<2",
        "verified:0<1",
-       "stale>1800s"
+       "stale>7200s"
       ],
       "sources": [
        "infersports"
@@ -6516,35 +6510,35 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 4392,
+      "stale_age_s": 29195,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 4350
+        "age_s": 15283
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 4391
+        "age_s": 29195
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 4392
+        "age_s": 13078
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 2460
+        "age_s": 27264
        }
       ],
-      "freshness": "stale_downgrade",
+      "freshness": "stale_withdraw",
       "deep_line": false,
       "shared_book": false,
       "main_line": 0.0
@@ -6633,32 +6627,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 391512,
+      "stale_age_s": 416316,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 391512
+        "age_s": 416316
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387714
+        "age_s": 412518
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321446
+        "age_s": 346250
        }
       ],
       "freshness": "ok",
@@ -6688,12 +6682,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 361,
+      "stale_age_s": 359,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 361
+        "age_s": 359
        }
       ],
       "freshness": "ok",
@@ -6786,37 +6780,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 366224,
+      "stale_age_s": 391028,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 365109
+        "age_s": 389913
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 363757
+        "age_s": 388561
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312567
+        "age_s": 337371
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 366224
+        "age_s": 391028
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 317229
+        "age_s": 342033
        }
       ],
       "freshness": "ok",
@@ -6847,12 +6841,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 347,
+      "stale_age_s": 342,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 347
+        "age_s": 342
        }
       ],
       "freshness": "ok",
@@ -6944,32 +6938,32 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 391524,
+      "stale_age_s": 416328,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 391524
+        "age_s": 416328
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 385756
+        "age_s": 410560
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312077
+        "age_s": 336881
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 387697
+        "age_s": 412501
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 321446
+        "age_s": 346250
        }
       ],
       "freshness": "ok",
@@ -7001,12 +6995,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 361,
+      "stale_age_s": 359,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 361
+        "age_s": 359
        }
       ],
       "freshness": "ok",
@@ -7099,37 +7093,37 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 966844,
+      "stale_age_s": 991648,
       "stale_detail": [
        {
         "book": "crown",
         "source": "infersports",
-        "age_s": 956984
+        "age_s": 981788
        },
        {
         "book": "hkjc",
         "source": "infersports",
-        "age_s": 60188
+        "age_s": 84992
        },
        {
         "book": "m8bet",
         "source": "infersports",
-        "age_s": 966285
+        "age_s": 991089
        },
        {
         "book": "macau",
         "source": "infersports",
-        "age_s": 312461
+        "age_s": 337265
        },
        {
         "book": "nova88",
         "source": "infersports",
-        "age_s": 966844
+        "age_s": 991648
        },
        {
         "book": "sbobet",
         "source": "infersports",
-        "age_s": 921965
+        "age_s": 946769
        }
       ],
       "freshness": "ok",
@@ -7160,18 +7154,692 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 380,
+      "stale_age_s": 382,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "odds_api",
-        "age_s": 380
+        "age_s": 382
        }
       ],
       "freshness": "ok",
       "deep_line": false,
       "shared_book": false,
       "main_line": -0.75
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_YT1CAABW",
+   "kickoff_utc": "2026-12-05T16:15:00Z",
+   "league_id": "ligue1",
+   "home": "Lille",
+   "away": "Auxerre",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-06 00:15",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": -1.0,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "report": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": -1.25,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 12
+     }
+    },
+    "close": {
+     "verification": "pending"
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 981792,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 981792
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 84992
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 955562
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 336917
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 979324
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 434574
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -1.0
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>7200s"
+      ],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 29195,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 22192
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 29195
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 21852
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 720
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 13115
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 2911
+       }
+      ],
+      "freshness": "stale_withdraw",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -1.25
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_H8BTJB26",
+   "kickoff_utc": "2026-12-05T17:00:00Z",
+   "league_id": "seriea",
+   "home": "Frosinone",
+   "away": "Inter Milan",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-06 01:00",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": 1.25,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "report": {
+     "verification": "verified",
+     "books": 8,
+     "sources": {
+      "infersports": {
+       "line": 1.25,
+       "books": 6
+      },
+      "odds_api": {
+       "line": 1.25,
+       "books": 2
+      }
+     },
+     "book_status": {
+      "single": 14
+     }
+    },
+    "close": {
+     "verification": "pending"
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 1030537,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 981761
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 84992
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 991227
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 336951
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 1030537
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 931350
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": 1.25
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "verified:0<1",
+       "no_shared_book"
+      ],
+      "sources": [
+       "infersports",
+       "odds_api"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "matchbook",
+       "nova88",
+       "pinnacle",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 418,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "odds_api",
+        "age_s": 418
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": 1.25
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_4RX7EYQV",
+   "kickoff_utc": "2026-12-05T17:30:00Z",
+   "league_id": "bundesliga",
+   "home": "Frankfurt",
+   "away": "W.Bremen",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-06 01:30",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": -0.25,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "report": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": -0.25,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 13
+     }
+    },
+    "close": {
+     "verification": "pending"
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 989608,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 887741
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 84992
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 986529
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 337000
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 989608
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 951486
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -0.25
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1",
+       "stale>7200s"
+      ],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 29195,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 61
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 29195
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": -268
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": -243
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": -227
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 27264
+       }
+      ],
+      "freshness": "stale_withdraw",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -0.25
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_B60G9QVP",
+   "kickoff_utc": "2026-12-05T17:30:00Z",
+   "league_id": "epl",
+   "home": "Nottm Forest",
+   "away": "Brighton",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-06 01:30",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": 0.0,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "report": {
+     "verification": "verified",
+     "books": 8,
+     "sources": {
+      "infersports": {
+       "line": 0.25,
+       "books": 6
+      },
+      "odds_api": {
+       "line": 0.25,
+       "books": 2
+      }
+     },
+     "book_status": {
+      "single": 15
+     }
+    },
+    "close": {
+     "verification": "pending"
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 390937,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 389326
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 85009
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 388561
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 337371
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 390937
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 342033
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": 0.0
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "verified:0<1",
+       "no_shared_book"
+      ],
+      "sources": [
+       "infersports",
+       "odds_api"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "matchbook",
+       "nova88",
+       "pinnacle",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 342,
+      "stale_detail": [
+       {
+        "book": "pinnacle",
+        "source": "odds_api",
+        "age_s": 342
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": 0.25
      },
      "close": {
       "status": "pending",
@@ -7206,6 +7874,23 @@
     "oddspapi": {
      "used": 68,
      "remaining": 182,
+     "limit": 250,
+     "month": "2026-12"
+    }
+   }
+  },
+  {
+   "at": "2026-12-05T01:38:28Z",
+   "phases": [
+    "close"
+   ],
+   "calls": {
+    "oddspapi_free": 24
+   },
+   "quota_after": {
+    "oddspapi": {
+     "used": 78,
+     "remaining": 172,
      "limit": 250,
      "month": "2026-12"
     }
