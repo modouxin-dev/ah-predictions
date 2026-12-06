@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T23:04:14Z",
+  "edition": "automatic",
+  "odds_format": "HK",
+  "picks": [],
+  "watched": [],
+  "watchlist": [
+    {
+      "match_id": "infs-evt_XZ5AWJDH",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Abha",
+      "away": "Kholood",
+      "kickoff_utc": "2026-12-07T13:40:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "oddspapi-id1000046373836114",
+      "fixture_id": null,
+      "league_id": "acl_elite",
+      "league": "亚冠精英",
+      "home": "Pakhtakor",
+      "away": "Tractor Tabriz",
+      "kickoff_utc": "2026-12-07T13:45:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "oddspapi-id1000046373836116",
+      "fixture_id": null,
+      "league_id": "acl_elite",
+      "league": "亚冠精英",
+      "home": "Al Wasl FC",
+      "away": "Al-Ittihad Club",
+      "kickoff_utc": "2026-12-07T16:00:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "oddspapi-id1000046373836118",
+      "fixture_id": null,
+      "league_id": "acl_elite",
+      "league": "亚冠精英",
+      "home": "Al Qadsiah",
+      "away": "Al-Shamal",
+      "kickoff_utc": "2026-12-07T16:00:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-558506",
+      "fixture_id": null,
+      "league_id": "seriea",
+      "league": "意甲",
+      "home": "Venezia FC",
+      "away": "US Sassuolo Calcio",
+      "kickoff_utc": "2026-12-07T17:30:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "oddspapi-id1000046373836120",
+      "fixture_id": null,
+      "league_id": "acl_elite",
+      "league": "亚冠精英",
+      "home": "Esteghlal FC Tehran",
+      "away": "FK Neftchi Fargona",
+      "kickoff_utc": "2026-12-07T18:15:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "oddspapi-id1000046373836124",
+      "fixture_id": null,
+      "league_id": "acl_elite",
+      "league": "亚冠精英",
+      "home": "Al Hilal SFC",
+      "away": "Al Ain FC",
+      "kickoff_utc": "2026-12-07T18:15:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "oddspapi-id1000046373836128",
+      "fixture_id": null,
+      "league_id": "acl_elite",
+      "league": "亚冠精英",
+      "home": "Al Sadd SC",
+      "away": "Al Quwa Al Jawiya",
+      "kickoff_utc": "2026-12-07T18:15:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_WB7181R6",
+      "fixture_id": null,
+      "league_id": "interim_infer_efac",
+      "league": "EFAC（InferSports 原名，赛事类型未核验）",
+      "home": "Guiseley",
+      "away": "Notts County",
+      "kickoff_utc": "2026-12-07T19:30:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-558503",
+      "fixture_id": null,
+      "league_id": "seriea",
+      "league": "意甲",
+      "home": "ACF Fiorentina",
+      "away": "Cagliari Calcio",
+      "kickoff_utc": "2026-12-07T19:45:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-564769",
+      "fixture_id": null,
+      "league_id": "laliga",
+      "league": "西甲",
+      "home": "Sevilla FC",
+      "away": "Málaga CF",
+      "kickoff_utc": "2026-12-07T20:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    }
+  ],
+  "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
+  "not_covered": "筛查上限 48 场；窗口内共发现 11 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；OddsPapi 赛程 csl: 未取得赛程（HTTP 404）；盘口采集：oddspapi:historical_error(OddsPapiError) 10场；盘口核验：no_quotes 2场；no_shared_book 4场；sources:1<2 5场；stale>7200s 5场；verified:0<1 9场。",
+  "window_fixtures": 11,
+  "screening_cap": 48,
+  "outside_screen": 0,
+  "fixture_source_counts": {
+    "football_data": {
+      "raw": 20,
+      "added": 3
+    },
+    "infersports": {
+      "raw": 341,
+      "added": 2
+    },
+    "oddspapi_fixtures": {
+      "raw": 6,
+      "added": 6
+    },
+    "titan007_fixtures": {
+      "raw": 750,
+      "added": 0
+    }
+  },
+  "collection_errors": [],
+  "collection_notes": [
+    "API-Football 未启用",
+    "OddsPapi 赛程 csl: 未取得赛程（HTTP 404）",
+    "盘口采集：oddspapi:historical_error(OddsPapiError) 10场",
+    "盘口核验：no_quotes 2场；no_shared_book 4场；sources:1<2 5场；stale>7200s 5场；verified:0<1 9场"
+  ],
+  "feature_evidence": {
+    "schema": 1,
+    "mode": "observation",
+    "note": "逐场因子证据；observation 模式不参与 score；无证据不得进评分",
+    "by_match": {}
+  }
+}
