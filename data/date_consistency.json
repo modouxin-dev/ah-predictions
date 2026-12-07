@@ -1,11 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T22:59:19Z",
+  "checked_at": "2026-12-07T03:02:47Z",
   "evidence_grade": "【已验证】本地时间与环境变量布尔事实",
   "ah_date": "2026-12-07",
   "ah_date_valid": true,
   "allowed_by_entry_check": [
-    "2026-12-06",
     "2026-12-07"
   ],
   "slot": "1",
