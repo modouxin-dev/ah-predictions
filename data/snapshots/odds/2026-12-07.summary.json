@@ -1,6 +1,6 @@
 {
  "report_date": "2026-12-07",
- "updated_at": "2026-12-08T06:25:23Z",
+ "updated_at": "2026-12-08T07:27:13Z",
  "csv": "2026-12-07.csv",
  "matches_screened": 13,
  "skipped": [],
@@ -205,12 +205,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60271,
+      "stale_age_s": 63976,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60271
+        "age_s": 63976
        }
       ],
       "freshness": "stale_withdraw",
@@ -495,12 +495,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 59874,
+      "stale_age_s": 63579,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 59874
+        "age_s": 63579
        }
       ],
       "freshness": "stale_withdraw",
@@ -783,12 +783,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 51807,
+      "stale_age_s": 55512,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 51807
+        "age_s": 55512
        }
       ],
       "freshness": "stale_withdraw",
@@ -891,12 +891,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 51777,
+      "stale_age_s": 55482,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 51777
+        "age_s": 55482
        }
       ],
       "freshness": "stale_withdraw",
@@ -1082,12 +1082,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 46508,
+      "stale_age_s": 50213,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 46508
+        "age_s": 50213
        }
       ],
       "freshness": "stale_withdraw",
@@ -1278,12 +1278,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 43667,
+      "stale_age_s": 47372,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 43667
+        "age_s": 47372
        }
       ],
       "freshness": "stale_withdraw",
@@ -1388,12 +1388,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 43865,
+      "stale_age_s": 47570,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 43865
+        "age_s": 47570
        }
       ],
       "freshness": "stale_withdraw",
@@ -1596,12 +1596,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 43949,
+      "stale_age_s": 47654,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 43949
+        "age_s": 47654
        }
       ],
       "freshness": "stale_withdraw",
@@ -1955,12 +1955,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 38280,
+      "stale_age_s": 41985,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 38280
+        "age_s": 41985
        }
       ],
       "freshness": "stale_withdraw",
@@ -2145,12 +2145,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 37375,
+      "stale_age_s": 41080,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 37375
+        "age_s": 41080
        }
       ],
       "freshness": "stale_withdraw",
@@ -2169,6 +2169,23 @@
  "runs": [
   {
    "at": "2026-12-08T06:25:23Z",
+   "phases": [
+    "close"
+   ],
+   "calls": {
+    "oddspapi_free": 30
+   },
+   "quota_after": {
+    "oddspapi": {
+     "used": 124,
+     "remaining": 126,
+     "limit": 250,
+     "month": "2026-12"
+    }
+   }
+  },
+  {
+   "at": "2026-12-08T07:27:13Z",
    "phases": [
     "close"
    ],
