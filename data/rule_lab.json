@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-08T06:37:08Z",
+  "checked_at": "2026-12-09T04:28:29Z",
   "evidence_grade": "【已验证】本地文件解析事实",
   "model_under_test": "线上规则档位（analyze.py / policy.py / config/settings.yaml），未改动任何一行",
   "live_model_modified": false,
-  "pool_rows": 710,
+  "pool_rows": 758,
   "outcome_rows": 22,
   "joined_decided_rows": 17,
   "thresholds": {
