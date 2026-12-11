@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "date": "2026-12-11",
+  "checked_at": "2026-12-11T11:48:16Z",
+  "mode": "observation",
+  "picks": 0,
+  "rows": [],
+  "note": "仅统计报告里真实存在的字段；value=None 表示未取得，不代表 0 分"
+}
