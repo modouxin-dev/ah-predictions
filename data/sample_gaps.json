@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-10T08:35:41Z",
-  "pool_days": 32,
-  "pool_rows": 795,
+  "checked_at": "2026-12-11T09:52:02Z",
+  "pool_days": 33,
+  "pool_rows": 830,
   "settled_rows": 15,
-  "unsettled_rows": 780,
+  "unsettled_rows": 815,
   "ledger_settled_rows": 24,
   "by_tier": {
     "high": {
@@ -23,8 +23,8 @@
     "min_total": 300
   },
   "recent_window_days": 7,
-  "recent_rows": 271,
-  "observed_daily_new_rows": 38.71,
+  "recent_rows": 277,
+  "observed_daily_new_rows": 39.57,
   "observed_daily_settled_rows": 0.0,
   "estimated_days_to_total_threshold": null,
   "estimate_note": "近期无已结算样本，无法推算达标天数（不编造估算）",
