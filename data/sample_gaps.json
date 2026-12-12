@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-11T09:52:02Z",
-  "pool_days": 33,
-  "pool_rows": 830,
+  "checked_at": "2026-12-12T10:18:45Z",
+  "pool_days": 35,
+  "pool_rows": 926,
   "settled_rows": 15,
-  "unsettled_rows": 815,
+  "unsettled_rows": 911,
   "ledger_settled_rows": 24,
   "by_tier": {
     "high": {
