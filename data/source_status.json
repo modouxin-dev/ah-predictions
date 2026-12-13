@@ -6,36 +6,36 @@
     "remaining": 99,
     "limit": 100,
     "period": "日",
-    "as_of": "2026-12-12T03:42:00Z"
+    "as_of": "2026-12-13T09:29:18Z"
    },
    "last_ok_at": "2026-11-04T12:36:23Z",
-   "last_call_at": "2026-12-12T03:42:00Z",
-   "last_error_at": "2026-12-12T03:42:00Z",
+   "last_call_at": "2026-12-13T09:29:18Z",
+   "last_error_at": "2026-12-13T09:29:18Z",
    "last_error": "status errors: {\"access\": \"Your account is suspended, check on https://dashboard.api-football.com.\"}"
   },
   "odds_api": {
    "quota": {
-    "used": 155,
-    "remaining": 345,
+    "used": 175,
+    "remaining": 325,
     "limit": 500,
     "period": "月",
-    "as_of": "2026-12-12T03:48:41Z"
+    "as_of": "2026-12-13T09:36:33Z"
    },
-   "last_call_at": "2026-12-12T03:48:41Z",
-   "last_ok_at": "2026-12-12T03:48:41Z"
+   "last_call_at": "2026-12-13T09:36:33Z",
+   "last_ok_at": "2026-12-13T09:36:33Z"
   },
   "oddspapi": {
    "quota": {
-    "used": 201,
-    "remaining": 49,
+    "used": 220,
+    "remaining": 30,
     "limit": 250,
     "period": "月",
     "month": "2026-12",
-    "as_of": "2026-12-12T03:54:50Z"
+    "as_of": "2026-12-13T09:39:57Z"
    },
-   "last_call_at": "2026-12-12T03:54:50Z",
-   "last_ok_at": "2026-12-12T03:48:52Z",
-   "last_error_at": "2026-12-12T03:54:50Z",
+   "last_call_at": "2026-12-13T09:39:57Z",
+   "last_ok_at": "2026-12-13T09:36:33Z",
+   "last_error_at": "2026-12-13T09:39:57Z",
    "last_error": "historical-odds HTTP 403",
    "note": "odds_snapshots: historical-odds 免费；Kuching-Gangwon(id1000066873835336) historical 404"
   },
@@ -50,30 +50,30 @@
    "last_ok_at": "2026-12-12T03:43:03Z"
   },
   "titan007": {
-   "last_call_at": "2026-12-12T03:48:49Z",
-   "last_ok_at": "2026-12-12T03:48:49Z"
+   "last_call_at": "2026-12-13T09:36:39Z",
+   "last_ok_at": "2026-12-13T09:36:39Z"
   },
   "football_data": {
-   "last_call_at": "2026-12-12T03:42:06Z",
-   "last_ok_at": "2026-12-12T03:42:06Z",
+   "last_call_at": "2026-12-13T09:29:23Z",
+   "last_ok_at": "2026-12-13T09:29:23Z",
    "quota": {
     "remaining": 9,
     "limit": 10,
     "period": "分钟",
-    "as_of": "2026-12-12T03:42:06Z"
+    "as_of": "2026-12-13T09:29:23Z"
    }
   },
   "infersports": {
-   "last_call_at": "2026-12-12T03:54:50Z",
-   "last_ok_at": "2026-12-12T03:54:50Z",
+   "last_call_at": "2026-12-13T09:41:59Z",
+   "last_ok_at": "2026-12-13T09:41:59Z",
    "quota": {
-    "used": 74,
-    "remaining": 126,
+    "used": 73,
+    "remaining": 127,
     "limit": 200,
     "period": "日(UTC)",
-    "as_of": "2026-12-12T03:54:50Z"
+    "as_of": "2026-12-13T09:41:59Z"
    }
   }
  },
- "updated_at": "2026-12-12T03:54:50Z"
+ "updated_at": "2026-12-13T09:41:59Z"
 }
