@@ -1,6 +1,6 @@
 {
  "report_date": "2026-12-12",
- "updated_at": "2026-12-13T07:59:05Z",
+ "updated_at": "2026-12-13T09:31:25Z",
  "csv": "2026-12-12.csv",
  "matches_screened": 48,
  "skipped": [],
@@ -2593,12 +2593,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 69851,
+      "stale_age_s": 75366,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 69851
+        "age_s": 75366
        }
       ],
       "freshness": "stale_withdraw",
@@ -2704,12 +2704,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 69812,
+      "stale_age_s": 75327,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 69812
+        "age_s": 75327
        }
       ],
       "freshness": "stale_withdraw",
@@ -2816,12 +2816,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 69861,
+      "stale_age_s": 75376,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 69861
+        "age_s": 75376
        }
       ],
       "freshness": "stale_withdraw",
@@ -3615,12 +3615,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 68023,
+      "stale_age_s": 73538,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 68023
+        "age_s": 73538
        }
       ],
       "freshness": "stale_withdraw",
@@ -3891,12 +3891,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 64426,
+      "stale_age_s": 69941,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 64426
+        "age_s": 69941
        }
       ],
       "freshness": "stale_withdraw",
@@ -4203,12 +4203,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 62692,
+      "stale_age_s": 68207,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 62692
+        "age_s": 68207
        }
       ],
       "freshness": "stale_withdraw",
@@ -4424,12 +4424,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 62632,
+      "stale_age_s": 68147,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 62632
+        "age_s": 68147
        }
       ],
       "freshness": "stale_withdraw",
@@ -4616,12 +4616,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 62693,
+      "stale_age_s": 68208,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 62693
+        "age_s": 68208
        }
       ],
       "freshness": "stale_withdraw",
@@ -4809,12 +4809,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 62734,
+      "stale_age_s": 68249,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 62734
+        "age_s": 68249
        }
       ],
       "freshness": "stale_withdraw",
@@ -5327,12 +5327,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60978,
+      "stale_age_s": 66493,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60978
+        "age_s": 66493
        }
       ],
       "freshness": "stale_withdraw",
@@ -5522,12 +5522,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60892,
+      "stale_age_s": 66407,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60892
+        "age_s": 66407
        }
       ],
       "freshness": "stale_withdraw",
@@ -5711,12 +5711,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60956,
+      "stale_age_s": 66471,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60956
+        "age_s": 66471
        }
       ],
       "freshness": "stale_withdraw",
@@ -5894,12 +5894,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60875,
+      "stale_age_s": 66390,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60875
+        "age_s": 66390
        }
       ],
       "freshness": "stale_withdraw",
@@ -6085,12 +6085,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60949,
+      "stale_age_s": 66464,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60949
+        "age_s": 66464
        }
       ],
       "freshness": "stale_withdraw",
@@ -6268,12 +6268,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60884,
+      "stale_age_s": 66399,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60884
+        "age_s": 66399
        }
       ],
       "freshness": "stale_withdraw",
@@ -6451,12 +6451,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60814,
+      "stale_age_s": 66329,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60814
+        "age_s": 66329
        }
       ],
       "freshness": "stale_withdraw",
@@ -6643,12 +6643,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 61036,
+      "stale_age_s": 66551,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 61036
+        "age_s": 66551
        }
       ],
       "freshness": "stale_withdraw",
@@ -6755,12 +6755,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 60846,
+      "stale_age_s": 66361,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 60846
+        "age_s": 66361
        }
       ],
       "freshness": "stale_withdraw",
@@ -7056,6 +7056,23 @@
   },
   {
    "at": "2026-12-13T07:59:05Z",
+   "phases": [
+    "close"
+   ],
+   "calls": {
+    "oddspapi_free": 54
+   },
+   "quota_after": {
+    "oddspapi": {
+     "used": 211,
+     "remaining": 39,
+     "limit": 250,
+     "month": "2026-12"
+    }
+   }
+  },
+  {
+   "at": "2026-12-13T09:31:25Z",
    "phases": [
     "close"
    ],
