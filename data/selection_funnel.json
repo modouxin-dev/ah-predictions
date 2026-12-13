@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "checked_at": "2026-12-12T10:22:59Z",
+ "checked_at": "2026-12-13T08:19:23Z",
  "source": "reports/*/*/*.json（只读；不含 rechecks）",
  "report_files": 39,
  "category_buckets": {
