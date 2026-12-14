@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-13T09:29:21Z",
+  "checked_at": "2026-12-14T09:53:39Z",
   "evidence_grade": "【已验证】本地配置与环境变量布尔事实；连通项为【运行时代理自检】",
   "policy": "免注册优先、缺凭据不静默、不阻断、不推断、不改源开关",
   "registered": [
@@ -291,40 +291,40 @@
     {
       "source": "uefa_fixtures",
       "url": "https://www.uefa.com/uefachampionsleague/",
-      "checked_at": "2026-12-13T09:29:18Z",
+      "checked_at": "2026-12-14T09:53:37Z",
       "http_status": 200,
       "bytes_read": 2048,
-      "elapsed_ms": 254,
+      "elapsed_ms": 312,
       "error_type": null,
       "note": "仅 HTTP 状态与首块字节数；不解析页面内容"
     },
     {
       "source": "jleague_acle",
       "url": "https://www.jleague.jp/en/acle/game/",
-      "checked_at": "2026-12-13T09:29:19Z",
+      "checked_at": "2026-12-14T09:53:38Z",
       "http_status": 200,
       "bytes_read": 2048,
-      "elapsed_ms": 332,
+      "elapsed_ms": 732,
       "error_type": null,
       "note": "仅 HTTP 状态与首块字节数；不解析页面内容"
     },
     {
       "source": "jleague",
       "url": "https://www.jleague.jp",
-      "checked_at": "2026-12-13T09:29:19Z",
+      "checked_at": "2026-12-14T09:53:38Z",
       "http_status": 200,
       "bytes_read": 2048,
-      "elapsed_ms": 1761,
+      "elapsed_ms": 369,
       "error_type": null,
       "note": "仅 HTTP 状态与首块字节数；不解析页面内容"
     },
     {
       "source": "afc",
       "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html",
-      "checked_at": "2026-12-13T09:29:21Z",
+      "checked_at": "2026-12-14T09:53:39Z",
       "http_status": 200,
       "bytes_read": 2048,
-      "elapsed_ms": 463,
+      "elapsed_ms": 400,
       "error_type": null,
       "note": "仅 HTTP 状态与首块字节数；不解析页面内容"
     }
