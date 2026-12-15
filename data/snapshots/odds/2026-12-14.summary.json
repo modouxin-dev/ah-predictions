@@ -1,6 +1,6 @@
 {
  "report_date": "2026-12-14",
- "updated_at": "2026-12-15T14:34:52Z",
+ "updated_at": "2026-12-15T15:54:20Z",
  "csv": "2026-12-14.csv",
  "matches_screened": 8,
  "skipped": [],
@@ -31,8 +31,8 @@
    "single": 1
   },
   "close": {
-   "missing": 6,
-   "pending": 2
+   "missing": 7,
+   "pending": 1
   }
  },
  "matches": [
@@ -1007,7 +1007,10 @@
      }
     },
     "close": {
-     "verification": "pending"
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
     }
    },
    "cross_verification": {
@@ -1272,6 +1275,21 @@
  "runs": [
   {
    "at": "2026-12-15T14:34:52Z",
+   "phases": [
+    "close"
+   ],
+   "calls": {},
+   "quota_after": {
+    "oddspapi": {
+     "used": 220,
+     "remaining": 30,
+     "limit": 250,
+     "month": "2026-12"
+    }
+   }
+  },
+  {
+   "at": "2026-12-15T15:54:20Z",
    "phases": [
     "close"
    ],
