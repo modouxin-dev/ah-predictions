@@ -1,45 +1,11 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T08:37:51Z",
+  "generated_at": "2026-12-15T15:59:14Z",
   "edition": "automatic",
   "odds_format": "HK",
   "picks": [],
   "watched": [],
   "watchlist": [
-    {
-      "match_id": "infs-evt_T9W2WH68",
-      "fixture_id": null,
-      "league_id": "spl",
-      "league": "沙特联",
-      "home": "Al Hazem",
-      "away": "Al Qadisiya Al Khubar",
-      "kickoff_utc": "2026-12-15T14:50:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "titan007-3047069",
-      "fixture_id": null,
-      "league_id": "spl",
-      "league": "沙特联",
-      "home": "哈森姆",
-      "away": "卡达西亚",
-      "kickoff_utc": "2026-12-15T14:50:00Z",
-      "tier": 2,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过",
-      "titan007_observation": {
-        "source": "titan007",
-        "home_line": 1.5,
-        "home_water": 0.87,
-        "away_water": 0.95
-      }
-    },
     {
       "match_id": "infs-evt_PY7V7YWS",
       "fixture_id": null,
@@ -126,8 +92,8 @@
     }
   ],
   "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
-  "not_covered": "筛查上限 32 场；窗口内共发现 8 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 8场；oddspapi:no_fixture_match 8场；盘口核验：no_quotes 1场；no_shared_book 5场；sources:1<2 2场；stale>7200s 2场；verified:0<1 7场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
-  "window_fixtures": 8,
+  "not_covered": "筛查上限 32 场；窗口内共发现 6 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 6场；oddspapi:no_fixture_match 6场；盘口核验：no_shared_book 5场；sources:1<2 1场；stale>7200s 4场；verified:0<1 6场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 6,
   "screening_cap": 32,
   "outside_screen": 0,
   "fixture_source_counts": {
@@ -136,12 +102,12 @@
       "added": 0
     },
     "infersports": {
-      "raw": 223,
-      "added": 7
+      "raw": 296,
+      "added": 6
     },
     "titan007_fixtures": {
-      "raw": 193,
-      "added": 1
+      "raw": 188,
+      "added": 0
     }
   },
   "collection_errors": [
@@ -150,8 +116,8 @@
   ],
   "collection_notes": [
     "API-Football 未启用",
-    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 8场；oddspapi:no_fixture_match 8场",
-    "盘口核验：no_quotes 1场；no_shared_book 5场；sources:1<2 2场；stale>7200s 2场；verified:0<1 7场"
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 6场；oddspapi:no_fixture_match 6场",
+    "盘口核验：no_shared_book 5场；sources:1<2 1场；stale>7200s 4场；verified:0<1 6场"
   ],
   "feature_evidence": {
     "schema": 1,
