@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-15T14:49:06Z",
+  "checked_at": "2026-12-16T08:59:28Z",
   "pool_days": 38,
-  "pool_rows": 981,
+  "pool_rows": 979,
   "ledger_rows": 24,
   "matched_rows": 15,
   "settled_rows": 15,
