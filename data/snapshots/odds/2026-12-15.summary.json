@@ -1,6 +1,6 @@
 {
  "report_date": "2026-12-15",
- "updated_at": "2026-12-16T08:54:10Z",
+ "updated_at": "2026-12-16T09:41:36Z",
  "csv": "2026-12-15.csv",
  "matches_screened": 6,
  "skipped": [],
@@ -1036,6 +1036,21 @@
   },
   {
    "at": "2026-12-16T08:54:10Z",
+   "phases": [
+    "close"
+   ],
+   "calls": {},
+   "quota_after": {
+    "oddspapi": {
+     "used": 220,
+     "remaining": 30,
+     "limit": 250,
+     "month": "2026-12"
+    }
+   }
+  },
+  {
+   "at": "2026-12-16T09:41:36Z",
    "phases": [
     "close"
    ],
