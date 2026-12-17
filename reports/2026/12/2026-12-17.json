@@ -1,39 +1,11 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-16T22:44:08Z",
+  "generated_at": "2026-12-17T02:06:46Z",
   "edition": "automatic",
   "odds_format": "HK",
   "picks": [],
   "watched": [],
   "watchlist": [
-    {
-      "match_id": "titan007-3122744",
-      "fixture_id": null,
-      "league_id": "interim_titan_intl_friendly",
-      "league": "国际友谊（titan007 原名）",
-      "home": "特克斯及凯科斯群岛女足",
-      "away": "英属维京群岛女足",
-      "kickoff_utc": "2026-12-17T01:00:00Z",
-      "tier": 3,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
-    {
-      "match_id": "titan007-3122767",
-      "fixture_id": null,
-      "league_id": "interim_titan_intl_friendly",
-      "league": "国际友谊（titan007 原名）",
-      "home": "日本U18",
-      "away": "韩国U18",
-      "kickoff_utc": "2026-12-17T02:00:00Z",
-      "tier": 3,
-      "list": "watchlist",
-      "confidence": null,
-      "withheld_category": "盘口跨来源核验未通过",
-      "withheld_reason": "盘口跨来源核验未通过"
-    },
     {
       "match_id": "infs-evt_FAGX5MKC",
       "fixture_id": null,
@@ -75,11 +47,25 @@
       "confidence": null,
       "withheld_category": "盘口跨来源核验未通过",
       "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_E2NAG0F3",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Khaleej Saihat",
+      "away": "Al Diriyah",
+      "kickoff_utc": "2026-12-18T13:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
     }
   ],
   "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
-  "not_covered": "筛查上限 32 场；窗口内共发现 5 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 3场；oddspapi:no_fixture_match 3场；盘口核验：no_quotes 2场；no_shared_book 2场；sources:1<2 1场；stale>7200s 1场；verified:0<1 3场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
-  "window_fixtures": 5,
+  "not_covered": "筛查上限 32 场；窗口内共发现 4 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 4场；oddspapi:no_fixture_match 4场；盘口核验：no_shared_book 2场；sources:1<2 2场；stale>7200s 2场；verified:0<1 4场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 4,
   "screening_cap": 32,
   "outside_screen": 0,
   "fixture_source_counts": {
@@ -88,12 +74,12 @@
       "added": 0
     },
     "infersports": {
-      "raw": 267,
-      "added": 3
+      "raw": 164,
+      "added": 4
     },
     "titan007_fixtures": {
       "raw": 247,
-      "added": 2
+      "added": 0
     }
   },
   "collection_errors": [
@@ -102,8 +88,8 @@
   ],
   "collection_notes": [
     "API-Football 未启用",
-    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 3场；oddspapi:no_fixture_match 3场",
-    "盘口核验：no_quotes 2场；no_shared_book 2场；sources:1<2 1场；stale>7200s 1场；verified:0<1 3场"
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 4场；oddspapi:no_fixture_match 4场",
+    "盘口核验：no_shared_book 2场；sources:1<2 2场；stale>7200s 2场；verified:0<1 4场"
   ],
   "feature_evidence": {
     "schema": 1,
