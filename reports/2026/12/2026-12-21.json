@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T00:59:33Z",
+  "edition": "automatic",
+  "odds_format": "HK",
+  "picks": [],
+  "watched": [],
+  "watchlist": [
+    {
+      "match_id": "infs-evt_H8VZQQ26",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Macarthur FC",
+      "away": "Central Coast",
+      "kickoff_utc": "2026-12-21T08:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_M1FPZS7T",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Al-Riyadh",
+      "away": "Al Hilal Riyadh",
+      "kickoff_utc": "2026-12-21T14:45:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_M1FCMV7T",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Al Ittihad Jeddah",
+      "away": "Shabab oman",
+      "kickoff_utc": "2026-12-21T17:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_NS360MGJ",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Al Ittihad Jeddah",
+      "away": "Al Shabab Riyadh",
+      "kickoff_utc": "2026-12-21T17:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-560701",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "kickoff_utc": "2026-12-21T20:00:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-564788",
+      "fixture_id": null,
+      "league_id": "laliga",
+      "league": "西甲",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompié",
+      "kickoff_utc": "2026-12-21T20:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_T9WKPA68",
+      "fixture_id": null,
+      "league_id": "laliga",
+      "league": "西甲",
+      "home": "Bilbao",
+      "away": "Real Betis",
+      "kickoff_utc": "2026-12-21T20:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    }
+  ],
+  "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
+  "not_covered": "筛查上限 32 场；窗口内共发现 7 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 7场；oddspapi:no_fixture_match 7场；盘口核验：no_pinnacle_and_asian<2 1场；no_quotes 2场；no_shared_book 3场；sources:1<2 2场；stale>7200s 2场；verified:0<1 5场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 7,
+  "screening_cap": 32,
+  "outside_screen": 0,
+  "fixture_source_counts": {
+    "football_data": {
+      "raw": 2,
+      "added": 2
+    },
+    "infersports": {
+      "raw": 98,
+      "added": 5
+    },
+    "titan007_fixtures": {
+      "raw": 751,
+      "added": 0
+    }
+  },
+  "collection_errors": [
+    "OddsPapi 赛程 acl_elite: BudgetExceeded",
+    "OddsPapi 赛程 csl: BudgetExceeded"
+  ],
+  "collection_notes": [
+    "API-Football 未启用",
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 7场；oddspapi:no_fixture_match 7场",
+    "盘口核验：no_pinnacle_and_asian<2 1场；no_quotes 2场；no_shared_book 3场；sources:1<2 2场；stale>7200s 2场；verified:0<1 5场"
+  ],
+  "feature_evidence": {
+    "schema": 1,
+    "mode": "observation",
+    "note": "逐场因子证据；observation 模式不参与 score；无证据不得进评分",
+    "by_match": {}
+  }
+}
