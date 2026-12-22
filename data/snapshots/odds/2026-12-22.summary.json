@@ -1,0 +1,674 @@
+{
+ "report_date": "2026-12-22",
+ "updated_at": "2026-12-22T23:41:40Z",
+ "csv": "2026-12-22.csv",
+ "matches_screened": 4,
+ "skipped": [],
+ "bookmakers": [
+  "crown",
+  "hkjc",
+  "m8bet",
+  "macau",
+  "nova88",
+  "sbobet"
+ ],
+ "counts": {
+  "open": {
+   "single": 4
+  },
+  "report": {
+   "single": 4
+  },
+  "close": {
+   "missing": 4
+  }
+ },
+ "matches": [
+  {
+   "match_id": "infs-evt_CGMTSDP3",
+   "kickoff_utc": "2026-12-22T19:00:00Z",
+   "league_id": "",
+   "home": "Wycombe",
+   "away": "Arsenal U21",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-23 03:00",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 2,
+     "sources": {
+      "infersports": {
+       "line": -1.25,
+       "books": 2
+      }
+     },
+     "book_status": {
+      "single": 2
+     }
+    },
+    "report": {
+     "verification": "single",
+     "books": 2,
+     "sources": {
+      "infersports": {
+       "line": -1.25,
+       "books": 2
+      }
+     },
+     "book_status": {
+      "single": 2
+     }
+    },
+    "close": {
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "macau"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": 207665,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 207665
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 72240
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -1.25
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "books:2<3",
+       "verified:0<1",
+       "no_pinnacle_and_asian<2"
+      ],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "macau"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": 226,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 226
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 226
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -1.25
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_PY765XWS",
+   "kickoff_utc": "2026-12-22T19:00:00Z",
+   "league_id": "",
+   "home": "Notts County",
+   "away": "Blackpool",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-23 03:00",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": -0.5,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "report": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": -0.5,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "close": {
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 211777,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 207671
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 83060
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 203206
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 72240
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 211777
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 58470
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -0.5
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1"
+      ],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 227,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 226
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 227
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 227
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 226
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 227
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 226
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": -0.5
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_T9W8XQ68",
+   "kickoff_utc": "2026-12-22T19:00:00Z",
+   "league_id": "",
+   "home": "Barnet",
+   "away": "Leicester",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-23 03:00",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": 0.5,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "report": {
+     "verification": "single",
+     "books": 6,
+     "sources": {
+      "infersports": {
+       "line": 0.75,
+       "books": 6
+      }
+     },
+     "book_status": {
+      "single": 6
+     }
+    },
+    "close": {
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 211778,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 207655
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 83051
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 203206
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 72240
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 211778
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 58470
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": 0.5
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "verified:0<1"
+      ],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "hkjc",
+       "m8bet",
+       "macau",
+       "nova88",
+       "sbobet"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": true,
+      "stale_age_s": 227,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 226
+       },
+       {
+        "book": "hkjc",
+        "source": "infersports",
+        "age_s": 227
+       },
+       {
+        "book": "m8bet",
+        "source": "infersports",
+        "age_s": 227
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 226
+       },
+       {
+        "book": "nova88",
+        "source": "infersports",
+        "age_s": 227
+       },
+       {
+        "book": "sbobet",
+        "source": "infersports",
+        "age_s": 226
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": 1.0
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": false
+  },
+  {
+   "match_id": "infs-evt_XZTQ05DH",
+   "kickoff_utc": "2026-12-22T19:00:00Z",
+   "league_id": "",
+   "home": "Luton",
+   "away": "Crystal Palace U21",
+   "list": "watchlist",
+   "kickoff_bjt": "2026-12-23 03:00",
+   "phases": {
+    "open": {
+     "verification": "single",
+     "books": 2,
+     "sources": {
+      "infersports": {
+       "line": -2.25,
+       "books": 2
+      }
+     },
+     "book_status": {
+      "single": 2
+     }
+    },
+    "report": {
+     "verification": "single",
+     "books": 2,
+     "sources": {
+      "infersports": {
+       "line": -2.25,
+       "books": 2
+      }
+     },
+     "book_status": {
+      "single": 2
+     }
+    },
+    "close": {
+     "verification": "missing",
+     "books": 0,
+     "sources": {},
+     "book_status": {}
+    }
+   },
+   "cross_verification": {
+    "enabled": true,
+    "advisory_only": true,
+    "phases": {
+     "open": {
+      "status": "ok",
+      "passed": true,
+      "reasons": [],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "macau"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": 207671,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 207671
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 72240
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": true,
+      "shared_book": false,
+      "main_line": -2.5
+     },
+     "report": {
+      "status": "fail",
+      "passed": false,
+      "reasons": [
+       "sources:1<2",
+       "books:2<3",
+       "verified:0<1",
+       "no_pinnacle_and_asian<2",
+       "deep_line"
+      ],
+      "sources": [
+       "infersports"
+      ],
+      "bookmakers_on_main": [
+       "crown",
+       "macau"
+      ],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": 226,
+      "stale_detail": [
+       {
+        "book": "crown",
+        "source": "infersports",
+        "age_s": 226
+       },
+       {
+        "book": "macau",
+        "source": "infersports",
+        "age_s": 226
+       }
+      ],
+      "freshness": "ok",
+      "deep_line": true,
+      "shared_book": false,
+      "main_line": -2.5
+     },
+     "close": {
+      "status": "pending",
+      "passed": null,
+      "reasons": [],
+      "sources": [],
+      "bookmakers_on_main": [],
+      "verified_books": [],
+      "pinnacle_or_asian": false,
+      "stale_age_s": null,
+      "freshness": "pending",
+      "deep_line": false,
+      "shared_book": false,
+      "main_line": null
+     }
+    },
+    "active_stage": "report",
+    "verdict": "review",
+    "advisory": "review"
+   },
+   "deep_line": true
+  }
+ ],
+ "runs": [
+  {
+   "at": "2026-12-22T23:41:40Z",
+   "phases": [
+    "close"
+   ],
+   "calls": {},
+   "quota_after": {
+    "oddspapi": {
+     "used": 220,
+     "remaining": 30,
+     "limit": 250,
+     "month": "2026-12"
+    }
+   }
+  }
+ ]
+}
