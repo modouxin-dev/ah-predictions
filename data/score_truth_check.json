@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-22T22:42:31Z",
+  "checked_at": "2026-12-22T23:56:32Z",
   "date_filter": "未取得",
   "evidence_grade": "【已验证】本地解析与声明事实",
   "ledger_rows": 24,
@@ -18,7 +18,7 @@
       "parser": "generic",
       "status": "NO_EXPLICIT_SCORE_FOUND",
       "claims": 0,
-      "error_type": "ConnectionError"
+      "error_type": "ReadTimeout"
     },
     {
       "source_id": "afc_official_scores",
