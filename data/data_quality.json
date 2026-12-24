@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-23T23:55:16Z",
+  "checked_at": "2026-12-24T02:17:56Z",
   "evidence_grade": "【已验证】本地文件解析事实",
-  "report_date": "2026-12-23",
-  "report_path": "/home/runner/work/ah-predictions/ah-predictions/reports/2026/12/2026-12-23.json",
+  "report_date": "2026-12-24",
+  "report_path": "/home/runner/work/ah-predictions/ah-predictions/reports/2026/12/2026-12-24.json",
   "report_exists": true,
   "report_parsed": true,
   "note": "只读盘点：不写回 predictions.csv / 报告 / 台账，不改任何模型或核验口径；所有数字来自文件解析，缺字段写『未取得』，不推断原因、不补造任何赛程盘口水位比分；样本精度只说明区间宽度，不构成命中率或优势结论（是否达门槛由 review.py 判定）。",
@@ -62,7 +62,7 @@
       "odds_if_known": 24
     },
     "snapshots_dir": "/home/runner/work/ah-predictions/ah-predictions/data/snapshots/odds",
-    "snapshot_files": 49,
+    "snapshot_files": 50,
     "snapshot_match_ids": 1065,
     "joinable_rows": 22,
     "odds_estimated_true": 0,
