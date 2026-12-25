@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T02:14:45Z",
+  "edition": "automatic",
+  "odds_format": "HK",
+  "picks": [],
+  "watched": [],
+  "watchlist": [
+    {
+      "match_id": "infs-evt_PY7SK2WS",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Western Sydney Wanderers",
+      "away": "Newcastle Jets",
+      "kickoff_utc": "2026-12-26T08:40:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_VEQKWBS2",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "kickoff_utc": "2026-12-26T12:30:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_CGMTBAP3",
+      "fixture_id": null,
+      "league_id": "championship",
+      "league": "英冠",
+      "home": "Bolton",
+      "away": "Burnley",
+      "kickoff_utc": "2026-12-26T12:30:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_T9W82068",
+      "fixture_id": null,
+      "league_id": "championship",
+      "league": "英冠",
+      "home": "Sheffield Utd",
+      "away": "Middlesbrough",
+      "kickoff_utc": "2026-12-26T12:30:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    }
+  ],
+  "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
+  "not_covered": "筛查上限 32 场；窗口内共发现 4 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 4场；oddspapi:no_fixture_match 4场；盘口核验：no_shared_book 4场；verified:0<1 4场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 4,
+  "screening_cap": 32,
+  "outside_screen": 0,
+  "fixture_source_counts": {
+    "football_data": {
+      "raw": 0,
+      "added": 0
+    },
+    "infersports": {
+      "raw": 213,
+      "added": 4
+    },
+    "titan007_fixtures": {
+      "raw": 127,
+      "added": 0
+    }
+  },
+  "collection_errors": [
+    "OddsPapi 赛程 acl_elite: BudgetExceeded",
+    "OddsPapi 赛程 csl: BudgetExceeded"
+  ],
+  "collection_notes": [
+    "API-Football 未启用",
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 4场；oddspapi:no_fixture_match 4场",
+    "盘口核验：no_shared_book 4场；verified:0<1 4场"
+  ],
+  "feature_evidence": {
+    "schema": 1,
+    "mode": "observation",
+    "note": "逐场因子证据；observation 模式不参与 score；无证据不得进评分",
+    "by_match": {}
+  }
+}
