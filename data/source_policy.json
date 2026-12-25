@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-25T16:05:27Z",
+  "checked_at": "2026-12-25T22:24:37Z",
   "evidence_grade": "【已验证】环境变量布尔事实 + 静态文件文本事实",
   "mode": "optional_enhancement",
   "policy": [
