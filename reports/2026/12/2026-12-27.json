@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-26T22:17:59Z",
+  "edition": "automatic",
+  "odds_format": "HK",
+  "picks": [],
+  "watched": [],
+  "watchlist": [
+    {
+      "match_id": "titan007-3127585",
+      "fixture_id": null,
+      "league_id": "interim_titan_intl_friendly",
+      "league": "国际友谊（titan007 原名）",
+      "home": "日本U20",
+      "away": "乌兹别克斯坦U20",
+      "kickoff_utc": "2026-12-27T02:00:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_QN8BFRCS",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Melbourne City",
+      "away": "Auckland FC",
+      "kickoff_utc": "2026-12-27T07:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_E2ND12F3",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Adelaide Utd",
+      "away": "Central Coast",
+      "kickoff_utc": "2026-12-27T09:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-560706",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "kickoff_utc": "2026-12-27T14:00:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-560703",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "kickoff_utc": "2026-12-27T16:30:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "fd-560704",
+      "fixture_id": null,
+      "league_id": "epl",
+      "league": "英超",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "kickoff_utc": "2026-12-27T19:00:00Z",
+      "tier": 1,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_YT0F4CBW",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "kickoff_utc": "2026-12-28T08:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    }
+  ],
+  "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
+  "not_covered": "筛查上限 32 场；窗口内共发现 7 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 6场；oddspapi:no_fixture_match 6场；盘口核验：no_quotes 1场；no_shared_book 6场；stale>7200s 1场；verified:0<1 6场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 7,
+  "screening_cap": 32,
+  "outside_screen": 0,
+  "fixture_source_counts": {
+    "football_data": {
+      "raw": 22,
+      "added": 3
+    },
+    "infersports": {
+      "raw": 239,
+      "added": 3
+    },
+    "titan007_fixtures": {
+      "raw": 375,
+      "added": 1
+    }
+  },
+  "collection_errors": [
+    "OddsPapi 赛程 acl_elite: BudgetExceeded",
+    "OddsPapi 赛程 csl: BudgetExceeded"
+  ],
+  "collection_notes": [
+    "API-Football 未启用",
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 6场；oddspapi:no_fixture_match 6场",
+    "盘口核验：no_quotes 1场；no_shared_book 6场；stale>7200s 1场；verified:0<1 6场"
+  ],
+  "feature_evidence": {
+    "schema": 1,
+    "mode": "observation",
+    "note": "逐场因子证据；observation 模式不参与 score；无证据不得进评分",
+    "by_match": {}
+  }
+}
