@@ -3,8 +3,8 @@
   "kind": "pre-kickoff candidate pool",
   "date": "2026-12-27",
   "source_report": "reports/2026/12/2026-12-27.json",
-  "captured_at": "2026-12-26T22:17:59Z",
-  "generated_at": "2026-12-26T22:18:00Z",
+  "captured_at": "2026-12-27T01:17:01Z",
+  "generated_at": "2026-12-27T01:17:02Z",
   "counts": {
     "total": 7,
     "recommended": 0,
@@ -14,7 +14,7 @@
   "rows": [
     {
       "date": "2026-12-27",
-      "captured_at": "2026-12-26T22:17:59Z",
+      "captured_at": "2026-12-27T01:17:01Z",
       "match_id": "titan007-3127585",
       "league": "国际友谊（titan007 原名）",
       "home": "日本U20",
@@ -42,7 +42,7 @@
     },
     {
       "date": "2026-12-27",
-      "captured_at": "2026-12-26T22:17:59Z",
+      "captured_at": "2026-12-27T01:17:01Z",
       "match_id": "infs-evt_QN8BFRCS",
       "league": "澳超",
       "home": "Melbourne City",
@@ -70,7 +70,7 @@
     },
     {
       "date": "2026-12-27",
-      "captured_at": "2026-12-26T22:17:59Z",
+      "captured_at": "2026-12-27T01:17:01Z",
       "match_id": "infs-evt_E2ND12F3",
       "league": "澳超",
       "home": "Adelaide Utd",
@@ -98,7 +98,7 @@
     },
     {
       "date": "2026-12-27",
-      "captured_at": "2026-12-26T22:17:59Z",
+      "captured_at": "2026-12-27T01:17:01Z",
       "match_id": "fd-560706",
       "league": "英超",
       "home": "Coventry City FC",
@@ -126,7 +126,7 @@
     },
     {
       "date": "2026-12-27",
-      "captured_at": "2026-12-26T22:17:59Z",
+      "captured_at": "2026-12-27T01:17:01Z",
       "match_id": "fd-560703",
       "league": "英超",
       "home": "Manchester United FC",
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-12-27",
-      "captured_at": "2026-12-26T22:17:59Z",
+      "captured_at": "2026-12-27T01:17:01Z",
       "match_id": "fd-560704",
       "league": "英超",
       "home": "Crystal Palace FC",
@@ -182,7 +182,7 @@
     },
     {
       "date": "2026-12-27",
-      "captured_at": "2026-12-26T22:17:59Z",
+      "captured_at": "2026-12-27T01:17:01Z",
       "match_id": "infs-evt_YT0F4CBW",
       "league": "澳超",
       "home": "Sydney FC",
