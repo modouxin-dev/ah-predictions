@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T01:58:49Z",
+  "edition": "automatic",
+  "odds_format": "HK",
+  "picks": [],
+  "watched": [],
+  "watchlist": [
+    {
+      "match_id": "infs-evt_YT0F4CBW",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Sydney FC",
+      "away": "Macarthur FC",
+      "kickoff_utc": "2026-12-28T08:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_DJ64M38P",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "kickoff_utc": "2026-12-29T08:45:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    }
+  ],
+  "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
+  "not_covered": "筛查上限 32 场；窗口内共发现 2 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 2场；oddspapi:no_fixture_match 2场；盘口核验：no_shared_book 2场；verified:0<1 2场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 2,
+  "screening_cap": 32,
+  "outside_screen": 0,
+  "fixture_source_counts": {
+    "football_data": {
+      "raw": 0,
+      "added": 0
+    },
+    "infersports": {
+      "raw": 153,
+      "added": 2
+    },
+    "titan007_fixtures": {
+      "raw": 191,
+      "added": 0
+    }
+  },
+  "collection_errors": [
+    "OddsPapi 赛程 acl_elite: BudgetExceeded",
+    "OddsPapi 赛程 csl: BudgetExceeded"
+  ],
+  "collection_notes": [
+    "API-Football 未启用",
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 2场；oddspapi:no_fixture_match 2场",
+    "盘口核验：no_shared_book 2场；verified:0<1 2场"
+  ],
+  "feature_evidence": {
+    "schema": 1,
+    "mode": "observation",
+    "note": "逐场因子证据；observation 模式不参与 score；无证据不得进评分",
+    "by_match": {}
+  }
+}
