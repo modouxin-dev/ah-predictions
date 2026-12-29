@@ -3,8 +3,8 @@
   "kind": "pre-kickoff candidate pool",
   "date": "2026-12-29",
   "source_report": "reports/2026/12/2026-12-29.json",
-  "captured_at": "2026-12-29T04:06:05Z",
-  "generated_at": "2026-12-29T04:06:06Z",
+  "captured_at": "2026-12-29T04:14:55Z",
+  "generated_at": "2026-12-29T04:14:56Z",
   "counts": {
     "total": 23,
     "recommended": 0,
@@ -14,7 +14,7 @@
   "rows": [
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "titan007-3133675",
       "league": "国际友谊（titan007 原名）",
       "home": "新疆女足",
@@ -42,7 +42,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "infs-evt_DJ64M38P",
       "league": "澳超",
       "home": "Melbourne Victory",
@@ -70,7 +70,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "titan007-3041423",
       "league": "澳超",
       "home": "墨尔本胜利",
@@ -98,7 +98,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "titan007-3127591",
       "league": "国际友谊（titan007 原名）",
       "home": "中国女足U20",
@@ -126,7 +126,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562044",
       "league": "英冠",
       "home": "Wrexham AFC",
@@ -154,7 +154,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-560716",
       "league": "英超",
       "home": "Hull City AFC",
@@ -182,7 +182,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-560719",
       "league": "英超",
       "home": "Tottenham Hotspur FC",
@@ -210,7 +210,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562037",
       "league": "英冠",
       "home": "West Bromwich Albion FC",
@@ -238,7 +238,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562038",
       "league": "英冠",
       "home": "Derby County FC",
@@ -266,7 +266,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562039",
       "league": "英冠",
       "home": "Swansea City AFC",
@@ -294,7 +294,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562040",
       "league": "英冠",
       "home": "Watford FC",
@@ -322,7 +322,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562042",
       "league": "英冠",
       "home": "Norwich City FC",
@@ -350,7 +350,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562043",
       "league": "英冠",
       "home": "Burnley FC",
@@ -378,7 +378,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562046",
       "league": "英冠",
       "home": "Middlesbrough FC",
@@ -406,7 +406,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562047",
       "league": "英冠",
       "home": "Bristol City FC",
@@ -434,7 +434,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562048",
       "league": "英冠",
       "home": "Millwall FC",
@@ -462,7 +462,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "infs-evt_G512MFY6",
       "league": "英冠",
       "home": "WBA",
@@ -490,7 +490,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "infs-evt_RVJ9DTNK",
       "league": "英冠",
       "home": "Watford",
@@ -518,7 +518,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "infs-evt_WBZKXVR6",
       "league": "英冠",
       "home": "Swansea",
@@ -546,7 +546,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562045",
       "league": "英冠",
       "home": "Birmingham City FC",
@@ -574,7 +574,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-560720",
       "league": "英超",
       "home": "Everton FC",
@@ -602,7 +602,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "fd-562041",
       "league": "英冠",
       "home": "Southampton FC",
@@ -630,7 +630,7 @@
     },
     {
       "date": "2026-12-29",
-      "captured_at": "2026-12-29T04:06:05Z",
+      "captured_at": "2026-12-29T04:14:55Z",
       "match_id": "infs-evt_T9W8YH68",
       "league": "澳超",
       "home": "Brisbane Roar",

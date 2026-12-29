@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T04:06:05Z",
+  "generated_at": "2026-12-29T04:14:55Z",
   "edition": "automatic",
   "odds_format": "HK",
   "picks": [],
@@ -50,7 +50,7 @@
       "titan007_observation": {
         "source": "titan007",
         "home_line": -0.25,
-        "home_water": 1.08,
+        "home_water": 1.09,
         "away_water": 0.8
       }
     },
@@ -336,7 +336,7 @@
     }
   ],
   "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
-  "not_covered": "筛查上限 32 场；窗口内共发现 23 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 21场；oddspapi:no_fixture_match 21场；盘口核验：no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 5场；verified:0<1 17场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "not_covered": "筛查上限 32 场；窗口内共发现 23 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 21场；oddspapi:no_fixture_match 21场；盘口核验：no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 4场；verified:0<1 17场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
   "window_fixtures": 23,
   "screening_cap": 32,
   "outside_screen": 0,
@@ -346,7 +346,7 @@
       "added": 15
     },
     "infersports": {
-      "raw": 140,
+      "raw": 141,
       "added": 5
     },
     "titan007_fixtures": {
@@ -361,7 +361,7 @@
   "collection_notes": [
     "API-Football 未启用",
     "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 21场；oddspapi:no_fixture_match 21场",
-    "盘口核验：no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 5场；verified:0<1 17场"
+    "盘口核验：no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 4场；verified:0<1 17场"
   ],
   "feature_evidence": {
     "schema": 1,

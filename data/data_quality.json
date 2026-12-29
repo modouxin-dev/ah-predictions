@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T04:06:06Z",
+  "checked_at": "2026-12-29T04:14:55Z",
   "evidence_grade": "【已验证】本地文件解析事实",
   "report_date": "2026-12-29",
   "report_path": "/home/runner/work/ah-predictions/ah-predictions/reports/2026/12/2026-12-29.json",
@@ -31,25 +31,25 @@
         "no_quotes": 6,
         "no_shared_book": 14,
         "sources:1<2": 3,
-        "stale>1800s": 5,
+        "stale>1800s": 4,
         "verified:0<1": 17
       }
     }
   ],
   "candidate_coverage": {
-    "raw": "筛查上限 32 场；窗口内共发现 23 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 21场；oddspapi:no_fixture_match 21场；盘口核验：no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 5场；verified:0<1 17场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+    "raw": "筛查上限 32 场；窗口内共发现 23 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 21场；oddspapi:no_fixture_match 21场；盘口核验：no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 4场；verified:0<1 17场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
     "max_fixtures": 32,
     "window_total": 23,
     "not_covered_count": 0,
     "note": "只解析报告已写明的数字，不推断漏采原因"
   },
   "verification_facts": {
-    "raw": "no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 5场；verified:0<1 17场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded",
+    "raw": "no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 4场；verified:0<1 17场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded",
     "items": {
       "no_quotes": 6,
       "no_shared_book": 14,
       "sources:1<2": 3,
-      "stale>1800s": 5,
+      "stale>1800s": 4,
       "verified:0<1": 17
     },
     "note": "只抄录报告已写明的项目与场数，不解释成因、不推断数据充足"
@@ -107,7 +107,7 @@
     "collection_notes": [
       "API-Football 未启用",
       "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 21场；oddspapi:no_fixture_match 21场",
-      "盘口核验：no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 5场；verified:0<1 17场"
+      "盘口核验：no_quotes 6场；no_shared_book 14场；sources:1<2 3场；stale>1800s 4场；verified:0<1 17场"
     ],
     "collection_errors": [
       "OddsPapi 赛程 acl_elite: BudgetExceeded",
