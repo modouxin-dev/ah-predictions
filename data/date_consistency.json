@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-28T01:57:53Z",
+  "checked_at": "2026-12-29T03:59:54Z",
   "evidence_grade": "【已验证】本地时间与环境变量布尔事实",
-  "ah_date": "2026-12-28",
+  "ah_date": "2026-12-29",
   "ah_date_valid": true,
   "allowed_by_entry_check": [
-    "2026-12-28"
+    "2026-12-29"
   ],
-  "slot": "1",
+  "slot": "2",
   "consistent": true,
   "status": "OK",
   "alerts": [
