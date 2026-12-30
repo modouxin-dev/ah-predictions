@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T22:24:18Z",
+  "edition": "automatic",
+  "odds_format": "HK",
+  "picks": [],
+  "watched": [],
+  "watchlist": [
+    {
+      "match_id": "infs-evt_CGMT3SP3",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Central Coast",
+      "away": "Melbourne City",
+      "kickoff_utc": "2026-12-31T08:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_YT02NABW",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Al-Ettifaq",
+      "away": "Al Feiha",
+      "kickoff_utc": "2026-12-31T13:10:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_WBZFCZR6",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Kholood",
+      "away": "Al Hazem",
+      "kickoff_utc": "2026-12-31T15:10:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_VEQXBTS2",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Al Ittihad Jeddah",
+      "away": "Taawon Buraidah",
+      "kickoff_utc": "2026-12-31T17:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_PY761YWS",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Auckland FC",
+      "away": "Adelaide Utd",
+      "kickoff_utc": "2027-01-01T04:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_VEQAWBS2",
+      "fixture_id": null,
+      "league_id": "aleague",
+      "league": "澳超",
+      "home": "Western Sydney Wanderers",
+      "away": "Macarthur FC",
+      "kickoff_utc": "2027-01-01T08:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    }
+  ],
+  "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
+  "not_covered": "筛查上限 32 场；窗口内共发现 6 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 6场；oddspapi:no_fixture_match 6场；盘口核验：no_shared_book 5场；sources:1<2 1场；stale>7200s 1场；verified:0<1 6场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 6,
+  "screening_cap": 32,
+  "outside_screen": 0,
+  "fixture_source_counts": {
+    "football_data": {
+      "raw": 7,
+      "added": 0
+    },
+    "infersports": {
+      "raw": 139,
+      "added": 6
+    },
+    "titan007_fixtures": {
+      "raw": 157,
+      "added": 0
+    }
+  },
+  "collection_errors": [
+    "OddsPapi 赛程 acl_elite: BudgetExceeded",
+    "OddsPapi 赛程 csl: BudgetExceeded"
+  ],
+  "collection_notes": [
+    "API-Football 未启用",
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 6场；oddspapi:no_fixture_match 6场",
+    "盘口核验：no_shared_book 5场；sources:1<2 1场；stale>7200s 1场；verified:0<1 6场"
+  ],
+  "feature_evidence": {
+    "schema": 1,
+    "mode": "observation",
+    "note": "逐场因子证据；observation 模式不参与 score；无证据不得进评分",
+    "by_match": {}
+  }
+}
