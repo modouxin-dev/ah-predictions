@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-30T22:24:18Z",
+  "generated_at": "2026-12-31T02:17:46Z",
   "edition": "automatic",
   "odds_format": "HK",
   "picks": [],
@@ -89,24 +89,66 @@
       "confidence": null,
       "withheld_category": "盘口跨来源核验未通过",
       "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_FAG3RSKC",
+      "fixture_id": null,
+      "league_id": "championship",
+      "league": "英冠",
+      "home": "Millwall",
+      "away": "Wolves",
+      "kickoff_utc": "2027-01-01T12:30:00Z",
+      "tier": 3,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_VEQDFES2",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Abha",
+      "away": "Al Fateh",
+      "kickoff_utc": "2027-01-01T12:50:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
+    },
+    {
+      "match_id": "infs-evt_QN86GDCS",
+      "fixture_id": null,
+      "league_id": "spl",
+      "league": "沙特联",
+      "home": "Neom SC",
+      "away": "Al Ahli Jeddah",
+      "kickoff_utc": "2027-01-01T14:00:00Z",
+      "tier": 2,
+      "list": "watchlist",
+      "confidence": null,
+      "withheld_category": "盘口跨来源核验未通过",
+      "withheld_reason": "盘口跨来源核验未通过"
     }
   ],
   "odds_source_note": "赛程、盘口与近期状态自动采集；推荐只用真实盘口，核验未完全通过的场次强制低信心并显式标注。",
-  "not_covered": "筛查上限 32 场；窗口内共发现 6 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 6场；oddspapi:no_fixture_match 6场；盘口核验：no_shared_book 5场；sources:1<2 1场；stale>7200s 1场；verified:0<1 6场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
-  "window_fixtures": 6,
+  "not_covered": "筛查上限 32 场；窗口内共发现 9 场。尚未自动采集伤停或首发，亚洲赛事基本面仍需人工核查。 数据源状态：API-Football 未启用；盘口采集：oddspapi:fixtures_error(BudgetExceeded) 9场；oddspapi:no_fixture_match 9场；盘口核验：no_shared_book 6场；sources:1<2 3场；stale>7200s 3场；verified:0<1 9场；OddsPapi 赛程 acl_elite: BudgetExceeded；OddsPapi 赛程 csl: BudgetExceeded。",
+  "window_fixtures": 9,
   "screening_cap": 32,
   "outside_screen": 0,
   "fixture_source_counts": {
     "football_data": {
-      "raw": 7,
+      "raw": 0,
       "added": 0
     },
     "infersports": {
-      "raw": 139,
-      "added": 6
+      "raw": 81,
+      "added": 9
     },
     "titan007_fixtures": {
-      "raw": 157,
+      "raw": 163,
       "added": 0
     }
   },
@@ -116,8 +158,8 @@
   ],
   "collection_notes": [
     "API-Football 未启用",
-    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 6场；oddspapi:no_fixture_match 6场",
-    "盘口核验：no_shared_book 5场；sources:1<2 1场；stale>7200s 1场；verified:0<1 6场"
+    "盘口采集：oddspapi:fixtures_error(BudgetExceeded) 9场；oddspapi:no_fixture_match 9场",
+    "盘口核验：no_shared_book 6场；sources:1<2 3场；stale>7200s 3场；verified:0<1 9场"
   ],
   "feature_evidence": {
     "schema": 1,

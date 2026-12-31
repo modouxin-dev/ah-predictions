@@ -21,5 +21,16 @@
  "infs-evt_VEQAWBS2": {
   "infersports": "evt_VEQAWBS2",
   "odds_api": "1c3b9be32d8c785ff635f2d5a6e97c0b"
+ },
+ "infs-evt_FAG3RSKC": {
+  "infersports": "evt_FAG3RSKC"
+ },
+ "infs-evt_VEQDFES2": {
+  "infersports": "evt_VEQDFES2",
+  "odds_api": "929dbeabe3fa71d22f94182e9d60ac06"
+ },
+ "infs-evt_QN86GDCS": {
+  "infersports": "evt_QN86GDCS",
+  "odds_api": "56d0998ac0b00bb894d74b92f102a05f"
  }
 }
