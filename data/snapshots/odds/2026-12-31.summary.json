@@ -1,6 +1,6 @@
 {
  "report_date": "2026-12-31",
- "updated_at": "2027-01-01T00:02:43Z",
+ "updated_at": "2027-01-01T02:23:09Z",
  "csv": "2026-12-31.csv",
  "matches_screened": 9,
  "skipped": [],
@@ -211,12 +211,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 57781,
+      "stale_age_s": 66212,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 57781
+        "age_s": 66212
        }
       ],
       "freshness": "stale_withdraw",
@@ -582,12 +582,12 @@
       ],
       "verified_books": [],
       "pinnacle_or_asian": true,
-      "stale_age_s": 31940,
+      "stale_age_s": 40371,
       "stale_detail": [
        {
         "book": "pinnacle",
         "source": "oddspapi",
-        "age_s": 31940
+        "age_s": 40371
        }
       ],
       "freshness": "stale_withdraw",
@@ -1596,6 +1596,23 @@
    ],
    "calls": {
     "oddspapi_billable": 2,
+    "oddspapi_free": 6
+   },
+   "quota_after": {
+    "oddspapi": {
+     "used": 2,
+     "remaining": 248,
+     "limit": 250,
+     "month": "2027-01"
+    }
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:09Z",
+   "phases": [
+    "close"
+   ],
+   "calls": {
     "oddspapi_free": 6
    },
    "quota_after": {
