@@ -6,36 +6,36 @@
     "remaining": 99,
     "limit": 100,
     "period": "日",
-    "as_of": "2027-01-01T02:30:36Z"
+    "as_of": "2027-01-02T02:28:16Z"
    },
    "last_ok_at": "2026-11-04T12:36:23Z",
-   "last_call_at": "2027-01-01T02:30:36Z",
-   "last_error_at": "2027-01-01T02:30:36Z",
+   "last_call_at": "2027-01-02T02:28:16Z",
+   "last_error_at": "2027-01-02T02:28:16Z",
    "last_error": "status errors: {\"access\": \"Your account is suspended, check on https://dashboard.api-football.com.\"}"
   },
   "odds_api": {
    "quota": {
-    "used": 6,
-    "remaining": 494,
+    "used": 18,
+    "remaining": 482,
     "limit": 500,
     "period": "月",
-    "as_of": "2027-01-01T02:39:51Z"
+    "as_of": "2027-01-02T02:38:38Z"
    },
-   "last_call_at": "2027-01-01T02:39:51Z",
-   "last_ok_at": "2027-01-01T02:39:51Z"
+   "last_call_at": "2027-01-02T02:38:38Z",
+   "last_ok_at": "2027-01-02T02:38:38Z"
   },
   "oddspapi": {
    "quota": {
-    "used": 15,
-    "remaining": 235,
+    "used": 30,
+    "remaining": 220,
     "limit": 250,
     "period": "月",
     "month": "2027-01",
-    "as_of": "2027-01-01T02:44:08Z"
+    "as_of": "2027-01-02T02:44:04Z"
    },
-   "last_call_at": "2027-01-01T02:44:08Z",
-   "last_ok_at": "2027-01-01T02:40:02Z",
-   "last_error_at": "2027-01-01T02:44:08Z",
+   "last_call_at": "2027-01-02T02:44:04Z",
+   "last_ok_at": "2027-01-02T02:38:58Z",
+   "last_error_at": "2027-01-02T02:44:04Z",
    "last_error": "historical-odds HTTP 403",
    "note": "odds_snapshots: historical-odds 免费；Kuching-Gangwon(id1000066873835336) historical 404"
   },
@@ -44,36 +44,36 @@
     "remaining": 59,
     "limit": 60,
     "period": "小时",
-    "as_of": "2027-01-01T02:30:56Z"
+    "as_of": "2027-01-02T02:28:44Z"
    },
-   "last_call_at": "2027-01-01T02:30:56Z",
-   "last_ok_at": "2027-01-01T02:30:56Z"
+   "last_call_at": "2027-01-02T02:28:44Z",
+   "last_ok_at": "2027-01-02T02:28:44Z"
   },
   "titan007": {
-   "last_call_at": "2027-01-01T02:39:57Z",
-   "last_ok_at": "2027-01-01T02:39:57Z"
+   "last_call_at": "2027-01-02T02:38:48Z",
+   "last_ok_at": "2027-01-02T02:38:48Z"
   },
   "football_data": {
-   "last_call_at": "2027-01-01T02:30:40Z",
-   "last_ok_at": "2027-01-01T02:30:40Z",
+   "last_call_at": "2027-01-02T02:38:40Z",
+   "last_ok_at": "2027-01-02T02:38:40Z",
    "quota": {
     "remaining": 9,
     "limit": 10,
     "period": "分钟",
-    "as_of": "2027-01-01T02:30:40Z"
+    "as_of": "2027-01-02T02:38:40Z"
    }
   },
   "infersports": {
-   "last_call_at": "2027-01-01T02:44:18Z",
-   "last_ok_at": "2027-01-01T02:44:18Z",
+   "last_call_at": "2027-01-02T02:44:24Z",
+   "last_ok_at": "2027-01-02T02:44:24Z",
    "quota": {
-    "used": 80,
-    "remaining": 120,
+    "used": 94,
+    "remaining": 106,
     "limit": 200,
     "period": "日(UTC)",
-    "as_of": "2027-01-01T02:44:18Z"
+    "as_of": "2027-01-02T02:44:24Z"
    }
   }
  },
- "updated_at": "2027-01-01T02:44:18Z"
+ "updated_at": "2027-01-02T02:44:24Z"
 }
